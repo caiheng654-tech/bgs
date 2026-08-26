@@ -1,0 +1,1519 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
+<meta name="theme-color" content="#0B1024">
+<meta name="format-detection" content="telephone=no">
+<title>自动化学院学生会 · 办公室部门 2026 招新</title>
+<meta name="description" content="自动化学院学生会办公室部门 2026 秋季招新 — 四大方向虚位以待，零基础也可报名。以电路之名，汇热忱之心。">
+<!-- TODO: 上线前把 og:image 换成真实域名的绝对地址（或删掉此标签） -->
+<meta property="og:title" content="自动化学院学生会办公室 · 2026 秋季招新">
+<meta property="og:description" content="让学院，因为有你而顺畅运转。四大方向虚位以待，零基础也可报名。">
+<meta property="og:type" content="website">
+<link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%230B1024'/%3E%3Cpath d='M10 38c6-14 12-14 18 0s12 14 18 0 8-10 8-10' stroke='%233B5BD6' stroke-width='4' fill='none' stroke-linecap='round'/%3E%3Ccircle cx='54' cy='22' r='4' fill='%23F68B1E'/%3E%3C/svg%3E">
+<style>
+/* ============================================================
+   设计令牌（全站唯一取色入口，改主题只改这里）
+   ============================================================ */
+:root{
+  --bg:#0B1024;
+  --bg-1:#111A38;
+  --bg-2:#16214A;
+  --ink:#EEF0F7;
+  --ink-dim:#9AA4C7;
+  --ink-faint:#5D6A99;
+  --circuit:#3B5BD6;
+  --circuit-bright:#5B7CF0;
+  --circuit-deep:#1D2D78;
+  --signal:#F68B1E;
+  --signal-deep:#D96E0A;
+  --ok:#35C48D;
+  --line:rgba(155,170,210,.14);
+  --glass:rgba(255,255,255,.045);
+  --radius:18px;
+  --font-cn:'HarmonyOS Sans SC','Noto Sans SC','PingFang SC','Microsoft YaHei',system-ui,sans-serif;
+  --font-en:'Archivo','Segoe UI',system-ui,sans-serif;
+  --font-mono:'JetBrains Mono','Cascadia Code','Consolas',monospace;
+  --ease-out:cubic-bezier(.22,1,.36,1);
+}
+/* ============ 基础 ============ */
+*{margin:0;padding:0;box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{
+  background:var(--bg);color:var(--ink);
+  font-family:var(--font-cn);font-weight:300;line-height:1.65;
+  overflow-x:hidden;-webkit-font-smoothing:antialiased;
+}
+::selection{background:rgba(91,124,240,.3);color:#fff}
+::-webkit-scrollbar{width:9px;height:6px}
+::-webkit-scrollbar-track{background:var(--bg)}
+::-webkit-scrollbar-thumb{background:linear-gradient(var(--bg-2),var(--bg));border-radius:9px}
+a{color:inherit;text-decoration:none}
+button{font-family:inherit;cursor:pointer;border:none;background:none;color:inherit}
+img{display:block;max-width:100%}
+.wrap{max-width:480px;margin:0 auto;padding:0 24px}
+.skip-link{position:absolute;left:-9999px;top:0;z-index:999}
+.skip-link:focus{position:fixed;left:12px;top:12px;width:auto;height:auto;padding:10px 18px;background:var(--ink);color:var(--bg);border-radius:999px;font-size:14px;font-weight:600;left:12px;clip:auto}
+:focus-visible{outline:2px solid var(--signal);outline-offset:2px;border-radius:6px}
+/* ============ 通用组件 ============ */
+.sec{padding:72px 0;position:relative}
+.sec-head{margin-bottom:36px}
+.sec-num{font-family:var(--font-mono);font-size:13px;color:var(--signal);letter-spacing:.12em;display:block;margin-bottom:10px}
+.sec-title{font-size:clamp(24px,6.5vw,32px);font-weight:700;letter-spacing:.5px;line-height:1.3}
+.sec-sub{margin-top:10px;font-size:14.5px;color:var(--ink-dim)}
+.card{background:var(--glass);border:1px solid var(--line);border-radius:var(--radius);padding:22px;transition:transform .35s var(--ease-out),border-color .35s,border-color .35s}
+.card:hover{border-color:rgba(91,124,240,.45);transform:translateY(-3px)}
+.mono{font-family:var(--font-mono)}
+.tag{display:inline-block;font-family:var(--font-mono);font-size:11.5px;letter-spacing:.06em;color:var(--circuit-bright);background:rgba(59,91,214,.14);border:1px solid rgba(59,91,214,.35);padding:3px 10px;border-radius:999px;margin:0 6px 6px 0}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:8px;min-height:52px;padding:0 26px;border-radius:999px;font-size:16px;font-weight:600;transition:transform .2s var(--ease-out),box-shadow .2s,background .2s;touch-action:manipulation}
+.btn:active{transform:scale(.97)}
+.btn-primary{background:linear-gradient(135deg,var(--signal),var(--signal-deep));color:#fff;box-shadow:0 8px 24px rgba(246,139,30,.28)}
+.btn-primary:hover{transform:translateY(-2px);box-shadow:0 12px 32px rgba(246,139,30,.4)}
+.btn-ghost{border:1px solid rgba(155,170,210,.35);color:var(--ink)}
+.btn-ghost:hover{background:var(--glass);border-color:rgba(91,124,240,.5)}
+.btn-block{width:100%}
+.grid-dot{background-image:radial-gradient(rgba(155,170,210,.09) 1px,transparent 1px);background-size:22px 22px}
+/* ============ 开场动画 ============ */
+#intro{position:fixed;inset:0;z-index:200;background:#070B1A;display:flex;align-items:center;justify-content:center;overflow:hidden;transition:opacity .6s var(--ease-out)}
+#intro.done{opacity:0;pointer-events:none}
+#introCanvas{position:absolute;inset:0;width:100%;height:100%}
+.intro-copy{position:relative;z-index:2;text-align:center;padding:0 28px;transform:translateY(-12px)}
+.intro-line{display:block;font-size:clamp(22px,6vw,32px);font-weight:700;letter-spacing:.14em;color:var(--ink)}
+.intro-line .ch{display:inline-block;opacity:0;transform:translateY(14px);transition:opacity .5s var(--ease-out),transform .5s var(--ease-out)}
+.intro-line .ch.on{opacity:1;transform:none}
+.intro-sub{margin-top:14px;font-size:14px;color:var(--ink-dim);letter-spacing:.28em;opacity:0;transition:opacity .8s var(--ease-out)}
+.intro-sub.on{opacity:1}
+.intro-skip{position:absolute;top:max(16px,env(safe-area-inset-top));right:20px;z-index:3;font-size:13px;color:var(--ink-faint);padding:8px 12px;letter-spacing:.1em}
+/* ============ 顶栏 ============ */
+.topbar{position:fixed;top:0;left:0;right:0;z-index:100;transition:background .3s,backdrop-filter .3s,border-color .3s;border-bottom:1px solid transparent}
+.topbar.scrolled{background:rgba(11,16,36,.82);-webkit-backdrop-filter:blur(14px);backdrop-filter:blur(14px);border-color:var(--line)}
+.topbar-in{max-width:960px;margin:0 auto;padding:0 20px;height:56px;display:flex;align-items:center;justify-content:space-between}
+.logo{display:flex;align-items:center;gap:9px;font-size:15px;font-weight:600;letter-spacing:.04em}
+.logo svg{width:26px;height:26px}
+.nav-links{display:flex;gap:4px}
+.nav-links a{font-size:13.5px;color:var(--ink-dim);padding:8px 11px;border-radius:999px;transition:color .2s,background .2s;position:relative}
+.nav-links a:hover,.nav-links a.active{color:var(--ink);background:rgba(255,255,255,.06)}
+.nav-links a.active::after{content:'';position:absolute;left:50%;bottom:3px;transform:translateX(-50%);width:14px;height:2px;border-radius:2px;background:var(--signal)}
+/* ============ Hero ============ */
+#hero{min-height:100svh;display:flex;flex-direction:column;justify-content:center;position:relative;padding:96px 0 56px;overflow:hidden}
+#hero::before{content:'';position:absolute;inset:0;background-image:radial-gradient(rgba(155,170,210,.08) 1px,transparent 1px);background-size:24px 24px;pointer-events:none}
+.hero-glow{position:absolute;width:420px;height:420px;border-radius:50%;filter:blur(90px);pointer-events:none;opacity:.5}
+.hero-glow.g1{background:rgba(59,91,214,.35);top:-140px;left:-120px}
+.hero-glow.g2{background:rgba(246,139,30,.16);bottom:-160px;right:-120px}
+.hero-wave{position:absolute;left:0;right:0;bottom:76px;width:100%;height:120px;opacity:.5;pointer-events:none}
+.hero-wave path{stroke-dasharray:6 10;animation:flow 7s linear infinite}
+@keyframes flow{to{stroke-dashoffset:-160}}
+.hero-inner{position:relative;z-index:2}
+.hero-badge{display:inline-flex;align-items:center;gap:8px;font-family:var(--font-mono);font-size:12px;color:var(--circuit-bright);background:rgba(59,91,214,.12);border:1px solid rgba(59,91,214,.3);padding:7px 14px;border-radius:999px;letter-spacing:.05em;margin-bottom:22px}
+.hero-badge::before{content:'';width:7px;height:7px;border-radius:50%;background:var(--ok);box-shadow:0 0 8px var(--ok);animation:blink 2.2s infinite}
+@keyframes blink{50%{opacity:.35}}
+.hero-title{font-size:clamp(34px,9.5vw,54px);font-weight:800;line-height:1.18;letter-spacing:1px;margin-bottom:18px}
+.hero-title .grad{background:linear-gradient(120deg,var(--circuit-bright),var(--signal));-webkit-background-clip:text;background-clip:text;-webkit-text-fill-color:transparent}
+.hero-lead{font-size:15.5px;color:var(--ink-dim);line-height:1.8;max-width:34em;margin-bottom:30px}
+.hero-cta{display:flex;flex-direction:column;gap:12px;margin-bottom:40px}
+.hero-stats{display:grid;grid-template-columns:repeat(4,1fr);gap:10px;margin-bottom:8px}
+.stat{background:var(--glass);border:1px solid var(--line);border-radius:14px;padding:13px 8px;text-align:center}
+.stat b{display:block;font-family:var(--font-en);font-size:clamp(18px,5vw,24px);font-weight:700;color:var(--ink);letter-spacing:.02em}
+.stat b em{font-style:normal;color:var(--signal);font-size:.72em;margin-left:1px}
+.stat span{display:block;margin-top:3px;font-size:11px;color:var(--ink-faint);letter-spacing:.05em}
+.scroll-hint{position:absolute;left:50%;bottom:22px;transform:translateX(-50%);z-index:2;display:flex;flex-direction:column;align-items:center;gap:6px;color:var(--ink-faint);font-size:11px;letter-spacing:.22em}
+.scroll-hint .line{width:1px;height:34px;background:linear-gradient(var(--signal),transparent);animation:drip 1.8s var(--ease-out) infinite}
+@keyframes drip{0%{transform:scaleY(0);transform-origin:top}55%{transform:scaleY(1);transform-origin:top}56%{transform-origin:bottom}100%{transform:scaleY(0);transform-origin:bottom}}
+/* ============ 公告栏 ============ */
+#notice{padding:0 0 8px}
+.notice-card{display:flex;align-items:center;justify-content:space-between;gap:14px;padding:18px 20px;background:linear-gradient(120deg,rgba(246,139,30,.12),rgba(59,91,214,.1));border:1px solid rgba(246,139,30,.3);border-radius:var(--radius);flex-wrap:wrap}
+.notice-txt b{display:block;font-size:15.5px;font-weight:600;margin-bottom:3px}
+.notice-txt span{font-size:12px;color:var(--ink-dim)}
+.cd{display:flex;gap:6px;align-items:flex-end}
+.cd-cell{text-align:center}
+.cd-cell b{display:flex;align-items:center;justify-content:center;min-width:34px;height:38px;background:var(--bg-1);border:1px solid var(--line);border-radius:9px;font-family:var(--font-mono);font-size:17px;color:var(--ink)}
+.cd-cell span{display:block;font-size:9.5px;color:var(--ink-faint);margin-top:4px;letter-spacing:.08em}
+.sig{display:flex;gap:3px;justify-content:center;margin-top:5px}
+.sig i{width:6px;height:3px;border-radius:2px;background:var(--ink-faint);transition:background .3s,box-shadow .3s}
+.sig i.on{background:var(--ok);box-shadow:0 0 6px var(--ok)}
+/* ============ 科普区 ============ */
+#about .about-intro{font-size:16px;line-height:1.9;color:var(--ink-dim);margin-bottom:26px}
+#about .about-intro b{color:var(--ink);font-weight:600}
+.func-grid{display:grid;grid-template-columns:1fr 1fr;gap:12px}
+.func{background:var(--glass);border:1px solid var(--line);border-radius:var(--radius);padding:18px 16px;transition:transform .3s var(--ease-out),border-color .3s}
+.func:hover{transform:translateY(-3px);border-color:rgba(91,124,240,.45)}
+.func-ico{width:38px;height:38px;border-radius:11px;display:flex;align-items:center;justify-content:center;background:rgba(59,91,214,.16);border:1px solid rgba(59,91,214,.35);margin-bottom:12px;color:var(--circuit-bright)}
+.func h4{font-size:15.5px;font-weight:600;margin-bottom:6px}
+.func p{font-size:12.5px;color:var(--ink-dim);line-height:1.7}
+.about-tail{margin-top:24px;text-align:center;font-size:14px;color:var(--ink-dim)}
+.about-tail b{color:var(--signal);font-weight:600}
+/* ============ 方向站 ============ */
+#directions{background:linear-gradient(180deg,transparent,rgba(17,26,56,.5) 18%,rgba(17,26,56,.5) 82%,transparent)}
+.dir-draw{margin:-6px 0 22px}
+.dir-draw svg{width:100%;height:46px}
+.dir-draw path{stroke:var(--circuit);stroke-width:2;fill:none;stroke-linecap:round;stroke-dasharray:1;stroke-dashoffset:1;transition:stroke-dashoffset 1.6s var(--ease-out)}
+.dir-draw path.drawn{stroke-dashoffset:0}
+.dir-strip{display:flex;gap:12px;overflow-x:auto;padding:6px 24px 18px;margin:0 -24px;scroll-snap-type:x mandatory;-webkit-overflow-scrolling:touch;scrollbar-width:none}
+.dir-strip::-webkit-scrollbar{display:none}
+.dir-card{flex:0 0 248px;scroll-snap-align:start;background:linear-gradient(160deg,var(--bg-1),var(--bg));border:1px solid var(--line);border-radius:var(--radius);padding:22px;cursor:pointer;position:relative;overflow:hidden;transition:transform .3s var(--ease-out),border-color .3s;min-height:250px;display:flex;flex-direction:column}
+.dir-card:hover{transform:translateY(-4px);border-color:rgba(246,139,30,.5)}
+.dir-card::after{content:'';position:absolute;right:-40px;top:-40px;width:110px;height:110px;border-radius:50%;background:radial-gradient(circle,rgba(59,91,214,.22),transparent 70%)}
+.dir-num{font-family:var(--font-mono);font-size:12px;color:var(--signal);letter-spacing:.14em}
+.dir-name{display:block;font-size:19px;font-weight:700;margin:8px 0 4px}
+.dir-tag{font-family:var(--font-mono);font-size:11.5px;color:var(--ink-faint);letter-spacing:.04em}
+.dir-quote{display:block;margin-top:14px;font-size:13px;color:var(--ink-dim);line-height:1.7;flex:1}
+.dir-more{margin-top:16px;font-size:13px;color:var(--circuit-bright);display:flex;align-items:center;gap:5px}
+.dir-more::after{content:'→';transition:transform .25s}
+.dir-card:hover .dir-more::after{transform:translateX(4px)}
+.dir-note{margin-top:6px;font-size:12px;color:var(--ink-faint);text-align:center}
+/* 弹窗 */
+.modal{position:fixed;inset:0;z-index:300;display:flex;align-items:flex-end;justify-content:center;opacity:0;visibility:hidden;transition:opacity .35s var(--ease-out),visibility .35s}
+.modal.open{opacity:1;visibility:visible}
+.dm-backdrop{position:absolute;inset:0;background:rgba(5,8,20,.72);-webkit-backdrop-filter:blur(6px);backdrop-filter:blur(6px)}
+.dm-card{position:relative;z-index:2;width:100%;max-width:520px;max-height:88dvh;overflow-y:auto;background:linear-gradient(170deg,var(--bg-1),var(--bg));border:1px solid var(--line);border-radius:22px 22px 0 0;padding:30px 24px calc(28px + env(safe-area-inset-bottom));transform:translateY(40px);transition:transform .4s var(--ease-out)}
+.modal.open .dm-card{transform:none}
+.dm-close{position:absolute;top:14px;right:16px;width:36px;height:36px;border-radius:50%;background:rgba(255,255,255,.07);font-size:18px;color:var(--ink-dim);display:flex;align-items:center;justify-content:center;transition:background .2s}
+.dm-close:hover{background:rgba(255,255,255,.14)}
+.dm-num{font-family:var(--font-mono);font-size:12px;color:var(--signal);letter-spacing:.14em}
+.dm-title{font-size:24px;font-weight:700;margin:6px 0 2px}
+.dm-tag{font-family:var(--font-mono);font-size:12px;color:var(--ink-faint)}
+.dm-quote{margin:16px 0 4px;font-size:17px;font-weight:600;color:var(--ink);line-height:1.55}
+.dm-desc{font-size:13.5px;color:var(--ink-dim);line-height:1.8;margin-bottom:18px}
+.dm-h{font-size:13px;color:var(--circuit-bright);letter-spacing:.1em;margin:18px 0 10px;display:flex;align-items:center;gap:8px}
+.dm-h::before{content:'';width:16px;height:1px;background:var(--circuit)}
+.dm-works{list-style:none;display:grid;gap:9px}
+.dm-works li{display:flex;gap:10px;font-size:13.5px;color:var(--ink-dim);line-height:1.65}
+.dm-works li::before{content:'';flex:0 0 10px;width:10px;height:10px;border-radius:50%;margin-top:6px;background:var(--circuit);box-shadow:0 0 0 3px rgba(59,91,214,.18)}
+.dm-chips{display:flex;flex-wrap:wrap;gap:7px}
+.dm-chip{font-size:12px;color:var(--ink-dim);background:rgba(255,255,255,.05);border:1px solid var(--line);padding:5px 12px;border-radius:999px}
+.dm-req{margin-top:14px;font-size:13px;color:var(--ink-dim);line-height:1.7}
+.dm-req b{color:var(--ok);font-weight:600}
+.dm-count{margin-top:10px;font-size:13px;color:var(--ink-dim)}
+.dm-count b{color:var(--signal);font-weight:600}
+.dm-cta{margin-top:24px}
+/* ============ 一天时间轴 ============ */
+.day-rail{position:relative;padding-left:30px}
+.day-rail::before{content:'';position:absolute;left:9px;top:8px;bottom:8px;width:2px;background:linear-gradient(180deg,var(--circuit),var(--signal));opacity:.5}
+.day-step{position:relative;margin-bottom:26px}
+.day-step:last-child{margin-bottom:0}
+.day-dot{position:absolute;left:-30px;top:6px;width:20px;height:20px;border-radius:50%;background:var(--bg);border:2px solid var(--circuit);display:flex;align-items:center;justify-content:center}
+.day-dot::after{content:'';width:6px;height:6px;border-radius:50%;background:var(--circuit-bright);box-shadow:0 0 8px var(--circuit-bright)}
+.day-time{font-family:var(--font-mono);font-size:12.5px;color:var(--signal);letter-spacing:.08em;margin-bottom:6px}
+.day-card h4{font-size:16px;font-weight:600;margin-bottom:6px}
+.day-card p{font-size:13px;color:var(--ink-dim);line-height:1.75}
+.day-tail{margin-top:28px;text-align:center;font-size:14px;color:var(--ink-dim)}
+.day-tail b{color:var(--ink);font-weight:600}
+/* ============ 收获 ============ */
+.gain-grid{display:grid;grid-template-columns:1fr 1fr;gap:12px}
+.gain .tag{color:var(--signal);background:rgba(246,139,30,.1);border-color:rgba(246,139,30,.3)}
+.gain h4{font-size:16px;font-weight:600;margin:12px 0 8px}
+.gain p{font-size:12.5px;color:var(--ink-dim);line-height:1.75}
+.gain-ico{width:38px;height:38px;border-radius:11px;display:flex;align-items:center;justify-content:center;background:rgba(246,139,30,.12);border:1px solid rgba(246,139,30,.3);color:var(--signal);font-family:var(--font-mono);font-size:15px}
+/* ============ 成长路径 ============ */
+.path-strip{display:flex;gap:12px;overflow-x:auto;padding:6px 0 12px;scroll-snap-type:x mandatory;-webkit-overflow-scrolling:touch;scrollbar-width:none}
+.path-strip::-webkit-scrollbar{display:none}
+.path-card{flex:0 0 240px;scroll-snap-align:start;background:var(--glass);border:1px solid var(--line);border-radius:var(--radius);padding:20px;position:relative;overflow:hidden}
+.path-card::before{content:'';position:absolute;top:0;left:0;right:0;height:3px;background:linear-gradient(90deg,var(--circuit),var(--signal));opacity:.8}
+.path-year{font-family:var(--font-mono);font-size:12px;color:var(--signal);letter-spacing:.1em}
+.path-card h4{font-size:16.5px;font-weight:700;margin:8px 0 6px}
+.path-card p{font-size:12.5px;color:var(--ink-dim);line-height:1.7}
+.path-tail{margin-top:20px;font-size:13.5px;color:var(--ink-dim);text-align:center}
+.path-tail b{color:var(--circuit-bright);font-weight:600}
+/* ============ 测验 ============ */
+.quiz-box{background:linear-gradient(160deg,var(--bg-1),var(--bg));border:1px solid var(--line);border-radius:var(--radius);padding:26px 22px}
+.quiz-progress{display:flex;align-items:center;gap:10px;margin-bottom:22px}
+.quiz-progress .sig{flex:1;margin:0;display:flex;gap:6px}
+.quiz-progress .sig i{flex:1;height:4px;background:rgba(255,255,255,.1);border-radius:2px;transition:background .4s,box-shadow .4s}
+.quiz-progress .sig i.on{background:var(--signal);box-shadow:0 0 10px rgba(246,139,30,.5)}
+.quiz-step{font-family:var(--font-mono);font-size:11.5px;color:var(--ink-faint);letter-spacing:.1em;white-space:nowrap}
+.quiz-q{font-size:17px;font-weight:600;line-height:1.6;margin-bottom:20px;min-height:3.4em}
+.quiz-opts{display:grid;gap:10px}
+.q-opt{text-align:left;padding:15px 16px;border-radius:14px;background:rgba(255,255,255,.04);border:1px solid var(--line);font-size:14px;color:var(--ink);line-height:1.55;transition:border-color .25s,background .25s,transform .2s}
+.q-opt:hover{border-color:rgba(91,124,240,.5)}
+.q-opt:active{transform:scale(.98)}
+.q-opt .k{font-family:var(--font-mono);color:var(--signal);margin-right:8px}
+.quiz-result{display:none;text-align:center;padding-top:6px}
+.quiz-result.show{display:block;animation:pop .5s var(--ease-out)}
+@keyframes pop{from{opacity:0;transform:scale(.94)}to{opacity:1;transform:none}}
+.res-badge{display:inline-flex;align-items:center;gap:8px;font-family:var(--font-mono);font-size:12px;color:var(--ok);background:rgba(53,196,141,.12);border:1px solid rgba(53,196,141,.35);padding:7px 14px;border-radius:999px;margin-bottom:16px}
+.res-name{font-size:clamp(26px,7vw,34px);font-weight:800;margin-bottom:8px}
+.res-name .grad{background:linear-gradient(120deg,var(--circuit-bright),var(--signal));-webkit-background-clip:text;background-clip:text;-webkit-text-fill-color:transparent}
+.res-desc{font-size:14px;color:var(--ink-dim);line-height:1.8;margin-bottom:14px}
+.res-path{font-size:13px;color:var(--circuit-bright);margin-bottom:22px}
+.res-actions{display:grid;gap:10px}
+.res-share{font-size:12.5px;color:var(--ink-faint);background:none;border:1px dashed var(--line);border-radius:999px;padding:12px;transition:border-color .2s,color .2s}
+.res-share:hover{color:var(--ink);border-color:rgba(91,124,240,.5)}
+/* ============ 部门生活 ============ */
+.life-strip{display:flex;gap:12px;overflow-x:auto;padding:6px 0 14px;scroll-snap-type:x mandatory;-webkit-overflow-scrolling:touch;scrollbar-width:none}
+.life-strip::-webkit-scrollbar{display:none}
+.life-card{flex:0 0 232px;scroll-snap-align:start;border-radius:var(--radius);overflow:hidden;border:1px solid var(--line);position:relative;height:168px;display:flex;align-items:center;justify-content:center}
+.life-card .ph{position:absolute;inset:0;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:8px;color:var(--ink-faint);font-size:12px;letter-spacing:.1em}
+.life-card .ph svg{width:30px;height:30px;opacity:.7}
+.lc-1{background:linear-gradient(150deg,#16214A,#0B1024)}
+.lc-2{background:linear-gradient(150deg,#1D2D78,#0B1024)}
+.lc-3{background:linear-gradient(150deg,#16214A,#111A38)}
+.lc-4{background:linear-gradient(150deg,#2A1B4A,#0B1024)}
+.life-tag{position:absolute;top:12px;left:12px;z-index:2;font-size:11.5px;color:var(--ink);background:rgba(11,16,36,.7);border:1px solid var(--line);padding:4px 10px;border-radius:999px;letter-spacing:.05em}
+.life-swipe{display:flex;align-items:center;gap:6px;font-size:12px;color:var(--ink-faint);letter-spacing:.1em;margin-top:4px}
+.life-swipe::before,.life-swipe::after{content:'';flex:1;height:1px;background:var(--line)}
+.life-vibe{display:flex;flex-wrap:wrap;gap:8px;justify-content:center;margin-top:18px}
+.vibe-chip{font-size:13px;color:var(--ink);background:rgba(59,91,214,.14);border:1px solid rgba(59,91,214,.35);padding:7px 16px;border-radius:999px;letter-spacing:.06em}
+.life-quote{margin-top:20px;text-align:center;font-size:14px;color:var(--ink-dim)}
+.life-quote b{color:var(--ink);font-weight:600}
+/* ============ 报名流程 ============ */
+.join-rail{position:relative;display:grid;gap:14px}
+.join-link{position:absolute;top:0;bottom:0;left:19px;width:2px;background:var(--line);overflow:hidden}
+.join-link i{position:absolute;inset:0;background:linear-gradient(180deg,var(--circuit),var(--signal));transform:scaleY(0);transform-origin:top;transition:transform 1.4s var(--ease-out)}
+.join-link.lit i{transform:scaleY(1)}
+.join-step{display:flex;gap:16px;position:relative}
+.join-dot{flex:0 0 40px;width:40px;height:40px;border-radius:50%;background:var(--bg-1);border:1px solid var(--line);display:flex;align-items:center;justify-content:center;font-family:var(--font-mono);font-size:14px;color:var(--circuit-bright);z-index:2}
+.join-body{flex:1;padding-top:3px}
+.join-body h4{font-size:16px;font-weight:600;margin-bottom:4px}
+.join-body p{font-size:13px;color:var(--ink-dim);line-height:1.7}
+.join-body .tip{display:inline-block;margin-top:6px;font-size:11.5px;color:var(--ok);background:rgba(53,196,141,.1);border:1px solid rgba(53,196,141,.3);padding:3px 9px;border-radius:999px}
+/* ============ FAQ ============ */
+.faq-item{background:var(--glass);border:1px solid var(--line);border-radius:16px;margin-bottom:10px;overflow:hidden}
+.faq-q{width:100%;display:flex;align-items:center;justify-content:space-between;gap:14px;text-align:left;padding:17px 18px;font-size:14.5px;font-weight:500;color:var(--ink);line-height:1.55}
+.faq-q .ic{flex:0 0 20px;width:20px;height:20px;border-radius:50%;border:1px solid var(--line);display:flex;align-items:center;justify-content:center;font-size:13px;color:var(--signal);transition:transform .3s var(--ease-out),border-color .3s;font-style:normal}
+.faq-item.open .faq-q .ic{transform:rotate(45deg);border-color:var(--signal)}
+.faq-a{display:grid;grid-template-rows:0fr;transition:grid-template-rows .35s var(--ease-out)}
+.faq-item.open .faq-a{grid-template-rows:1fr}
+.faq-a-inner{overflow:hidden}
+.faq-a p{padding:0 18px 18px;font-size:13.5px;color:var(--ink-dim);line-height:1.8}
+/* ============ 报名区 ============ */
+#apply{position:relative;overflow:hidden;text-align:center}
+#apply::before{content:'';position:absolute;inset:0;background-image:radial-gradient(rgba(155,170,210,.07) 1px,transparent 1px);background-size:22px 22px;pointer-events:none}
+.apply-draw{margin:0 auto 8px;max-width:380px}
+.apply-draw svg{width:100%;height:40px}
+.apply-draw path{stroke:var(--signal);stroke-width:2;fill:none;stroke-linecap:round;stroke-dasharray:1;stroke-dashoffset:1;transition:stroke-dashoffset 1.8s var(--ease-out) .2s}
+.apply-draw path.drawn{stroke-dashoffset:0}
+.apply-title{font-size:clamp(26px,7vw,36px);font-weight:800;line-height:1.3;margin-bottom:12px}
+.apply-title .grad{background:linear-gradient(120deg,var(--circuit-bright),var(--signal));-webkit-background-clip:text;background-clip:text;-webkit-text-fill-color:transparent}
+.apply-sub{font-size:14.5px;color:var(--ink-dim);margin-bottom:32px}
+.apply-qr{width:176px;height:176px;margin:0 auto 26px;padding:12px;background:#fff;border-radius:16px;position:relative}
+.apply-qr canvas{width:100%;height:100%;display:block;border-radius:4px}
+.apply-qr .tip{position:absolute;left:50%;top:50%;transform:translate(-50%,-50%);font-size:11px;color:var(--ink-faint);white-space:nowrap;letter-spacing:.05em}
+.apply-qr::after{content:'招新群二维码（待替换）';position:absolute;left:50%;bottom:-26px;transform:translateX(-50%);font-size:11px;color:var(--ink-faint);letter-spacing:.05em;white-space:nowrap}
+.apply-actions{display:grid;gap:12px;margin-bottom:18px}
+.apply-note{font-size:12px;color:var(--ink-faint);line-height:1.8}
+.apply-note b{color:var(--ink-dim);font-weight:500}
+/* ============ 页脚 ============ */
+footer{border-top:1px solid var(--line);padding:36px 0 calc(84px + env(safe-area-inset-bottom));text-align:center}
+.foot-brand{font-size:15px;font-weight:600;margin-bottom:6px;display:flex;align-items:center;justify-content:center;gap:8px}
+.foot-brand svg{width:20px;height:20px}
+.foot-line{font-size:12px;color:var(--ink-faint);line-height:2;margin-top:10px}
+/* ============ 悬浮元素 ============ */
+.apply-bar{position:fixed;left:0;right:0;bottom:0;z-index:90;background:rgba(11,16,36,.9);-webkit-backdrop-filter:blur(12px);backdrop-filter:blur(12px);border-top:1px solid var(--line);padding:10px 16px calc(10px + env(safe-area-inset-bottom));transform:translateY(110%);transition:transform .4s var(--ease-out)}
+.apply-bar.show{transform:none}
+.apply-bar-in{max-width:480px;margin:0 auto;display:flex;align-items:center;gap:12px}
+.apply-bar-txt{flex:1;min-width:0}
+.apply-bar-txt b{display:block;font-size:13.5px;font-weight:600;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.apply-bar-txt span{font-size:11px;color:var(--ink-faint);font-family:var(--font-mono)}
+.apply-bar .btn{min-height:44px;padding:0 22px;font-size:14.5px;flex:0 0 auto}
+.back-top{position:fixed;right:16px;bottom:calc(84px + env(safe-area-inset-bottom));z-index:89;width:42px;height:42px;border-radius:50%;background:var(--bg-2);border:1px solid var(--line);color:var(--ink-dim);font-size:17px;display:flex;align-items:center;justify-content:center;opacity:0;visibility:hidden;transform:translateY(8px);transition:all .3s var(--ease-out)}
+.back-top.show{opacity:1;visibility:visible;transform:none}
+.back-top:hover{color:var(--signal);border-color:rgba(246,139,30,.5)}
+/* ============ 滚动渐入 ============ */
+.reveal{opacity:0;transform:translateY(26px);transition:opacity .7s var(--ease-out),transform .7s var(--ease-out)}
+.reveal.in{opacity:1;transform:none}
+.reveal-d1{transition-delay:.08s}.reveal-d2{transition-delay:.16s}.reveal-d3{transition-delay:.24s}.reveal-d4{transition-delay:.32s}
+/* ============ 响应式 ============ */
+@media(min-width:768px){
+  .wrap{max-width:680px}
+  .hero-cta{flex-direction:row}
+  .hero-cta .btn{min-width:200px}
+  .func-grid{grid-template-columns:repeat(4,1fr)}
+  .gain-grid{grid-template-columns:repeat(4,1fr)}
+  .dir-strip,.path-strip,.life-strip{overflow:visible;flex-wrap:wrap;justify-content:center;margin:0 auto}
+  .dir-card{flex:1 1 220px;max-width:260px}
+  .path-card{flex:1 1 200px;max-width:240px}
+  .life-card{flex:1 1 220px;max-width:260px;height:180px}
+  .join-rail{grid-template-columns:repeat(4,1fr);gap:0}
+  .join-link{display:none}
+  .join-step{flex-direction:column;align-items:center;text-align:center;padding:0 10px}
+  .join-body{padding-top:12px}
+  .notice-card{flex-wrap:nowrap}
+}
+/* ============ 升级：全局背景层与层级 ============ */
+#bgCanvas{position:fixed;inset:0;width:100%;height:100%;z-index:0;pointer-events:none}
+main,footer{position:relative;z-index:1}
+.topbar{z-index:100}
+/* 分区水印数字 */
+.sec{overflow:hidden}
+.sec-watermark{position:absolute;top:26px;right:-8px;font-family:var(--font-mono);font-size:clamp(88px,22vw,170px);font-weight:800;line-height:1;color:rgba(155,170,210,.055);pointer-events:none;user-select:none;z-index:0}
+.sec .wrap{position:relative;z-index:1}
+/* 分区背景层次 */
+#gain,#faq{background:linear-gradient(180deg,transparent,rgba(17,26,56,.4) 18%,rgba(17,26,56,.4) 82%,transparent)}
+#life{background:linear-gradient(180deg,transparent,rgba(22,26,74,.32) 22%,rgba(22,26,74,.32) 78%,transparent)}
+/* ============ 升级：Hero 入场（开场动画结束后触发） ============ */
+.hero-inner>*{opacity:0;transform:translateY(26px);transition:opacity .75s var(--ease-out),transform .75s var(--ease-out)}
+.intro-done .hero-inner>*{opacity:1;transform:none}
+.intro-done .hero-inner>*:nth-child(1){transition-delay:.1s}
+.intro-done .hero-inner>*:nth-child(2){transition-delay:.2s}
+.intro-done .hero-inner>*:nth-child(3){transition-delay:.3s}
+.intro-done .hero-inner>*:nth-child(4){transition-delay:.42s}
+.intro-done .hero-inner>*:nth-child(5){transition-delay:.54s}
+/* Hero 滚动视差：内容淡出上移（JS 驱动） */
+.hero-par{will-change:transform,opacity}
+/* ============ 升级：按钮扫光 ============ */
+.btn-primary{position:relative;overflow:hidden}
+.btn-primary::after{content:'';position:absolute;top:0;left:-70%;width:45%;height:100%;background:linear-gradient(100deg,transparent,rgba(255,255,255,.38),transparent);transform:skewX(-20deg);transition:left .55s var(--ease-out)}
+.btn-primary:hover::after{left:135%}
+/* ============ 升级：卡片渐变描边 ============ */
+.card::before,.dir-card::before,.path-card::before,.gain::before{content:'';position:absolute;inset:0;border-radius:inherit;padding:1px;background:linear-gradient(160deg,rgba(91,124,240,.5),transparent 42%,transparent 60%,rgba(246,139,30,.3));-webkit-mask:linear-gradient(#000 0 0) content-box,linear-gradient(#000 0 0);-webkit-mask-composite:xor;mask-composite:exclude;opacity:0;transition:opacity .4s;pointer-events:none}
+.card:hover::before,.dir-card:hover::before,.path-card:hover::before,.gain:hover::before{opacity:1}
+/* ============ 升级：方向卡数字动效 ============ */
+.dir-card .dir-num{transition:transform .35s var(--ease-out),color .35s}
+.dir-card:hover .dir-num{transform:translateX(8px);color:var(--signal)}
+.dir-card .dir-ico{transition:transform .4s var(--ease-out)}
+.dir-card:hover .dir-ico{transform:translateY(-3px) scale(1.06)}
+/* ============ 升级：标题光带 ============ */
+.grad-underline{position:relative}
+.grad-underline::after{content:'';position:absolute;left:-2%;right:-2%;bottom:2px;height:10px;background:linear-gradient(90deg,rgba(91,124,240,.4),rgba(246,139,30,.4));filter:blur(12px);z-index:-1;border-radius:50%}
+/* ============ 升级：弹窗内容错峰入场 ============ */
+.dm-body>*{opacity:0;transform:translateY(16px);transition:opacity .5s var(--ease-out),transform .5s var(--ease-out)}
+.modal.open .dm-body>*{opacity:1;transform:none}
+.modal.open .dm-body>*:nth-child(1){transition-delay:.06s}
+.modal.open .dm-body>*:nth-child(2){transition-delay:.12s}
+.modal.open .dm-body>*:nth-child(3){transition-delay:.18s}
+.modal.open .dm-body>*:nth-child(4){transition-delay:.24s}
+.modal.open .dm-body>*:nth-child(5){transition-delay:.3s}
+.modal.open .dm-body>*:nth-child(6){transition-delay:.36s}
+.modal.open .dm-body>*:nth-child(7){transition-delay:.42s}
+.modal.open .dm-body>*:nth-child(8){transition-delay:.48s}
+/* ============ 升级：测验选项反馈 ============ */
+.q-opt{position:relative;overflow:hidden}
+.q-opt.picked{border-color:var(--signal);background:rgba(246,139,30,.1);transform:scale(.99)}
+.q-opt.picked::after{content:'';position:absolute;left:0;top:0;bottom:0;width:3px;background:var(--signal);animation:pickBar .3s var(--ease-out)}
+@keyframes pickBar{from{width:0}to{width:3px}}
+/* ============ 升级：返回顶部发光 ============ */
+.back-top{transition:all .3s var(--ease-out)}
+.back-top:hover{box-shadow:0 0 18px rgba(246,139,30,.35)}
+/* ============ 升级2：Hero 3D 画布 ============ */
+#heroCanvas{position:absolute;inset:0;width:100%;height:100%;pointer-events:none;z-index:1}
+.hero-inner{z-index:2}
+/* ============ 升级2：滚动电影区（三章叙事） ============ */
+#journey{background:linear-gradient(180deg,transparent,rgba(17,26,56,.5) 16%,rgba(17,26,56,.5) 84%,transparent)}
+.journey{position:relative}
+.journey-canvas{position:relative;height:200px;margin-bottom:10px}
+#jcCanvas{position:absolute;inset:0;width:100%;height:100%}
+.journey-stage{position:relative;min-height:236px}
+.j-chapter{position:absolute;inset:0;opacity:0;transform:translateY(18px);transition:opacity .55s var(--ease-out),transform .55s var(--ease-out);pointer-events:none}
+.j-chapter.active{opacity:1;transform:none}
+.j-num{font-family:var(--font-mono);font-size:12px;color:var(--signal);letter-spacing:.14em;display:block;margin-bottom:10px}
+.j-chapter h3{font-size:clamp(20px,5.5vw,26px);font-weight:700;margin-bottom:10px}
+.j-chapter p{font-size:14px;color:var(--ink-dim);line-height:1.85;max-width:32em}
+.j-progress{height:3px;background:rgba(255,255,255,.08);border-radius:3px;overflow:hidden;margin-top:28px}
+.j-progress i{display:block;height:100%;width:0;background:linear-gradient(90deg,var(--circuit),var(--signal));border-radius:3px;transition:width .15s linear;box-shadow:0 0 12px rgba(246,139,30,.5)}
+/* ============ 升级2：3D 卡片翻入 ============ */
+.reveal3d{opacity:0;transform:perspective(900px) rotateX(16deg) translateY(34px);transform-origin:50% 0%;transition:opacity .8s var(--ease-out),transform .8s var(--ease-out)}
+.reveal3d.in{opacity:1;transform:perspective(900px) rotateX(0deg) translateY(0)}
+/* ============ 动效降级 ============ */
+@media(prefers-reduced-motion:reduce){
+  *,*::before,*::after{animation-duration:.01ms!important;animation-iteration-count:1!important;transition-duration:.01ms!important;scroll-behavior:auto!important}
+  .reveal{opacity:1;transform:none}
+  .reveal3d{opacity:1;transform:none}
+  .j-chapter{opacity:0;transform:none}
+  .j-chapter.active{opacity:1}
+}
+</style>
+</head>
+<body>
+<a class="skip-link" href="#main">跳到主要内容</a>
+
+<!-- ============ 开场动画 ============ -->
+<div id="intro" aria-hidden="true">
+  <canvas id="introCanvas"></canvas>
+  <div class="intro-copy">
+    <span class="intro-line" id="introLine"></span>
+    <span class="intro-sub">以电路之名 · 汇热忱之心</span>
+  </div>
+  <button class="intro-skip" id="introSkip">跳过</button>
+</div>
+
+<!-- ============ 全局粒子背景（固定层） ============ -->
+<canvas id="bgCanvas" aria-hidden="true"></canvas>
+
+<!-- ============ 顶栏 ============ -->
+<header class="topbar" id="topbar">
+  <div class="topbar-in">
+    <a class="logo" href="#hero" aria-label="回到顶部">
+      <svg viewBox="0 0 32 32" fill="none" aria-hidden="true"><path d="M3 20c4-10 8-10 12 0s8 10 12 0 3-6 3-6" stroke="#3B5BD6" stroke-width="2.6" stroke-linecap="round"/><circle cx="28" cy="12" r="2.2" fill="#F68B1E"/></svg>
+      <span>办公室</span>
+    </a>
+    <nav class="nav-links" aria-label="页面导航">
+      <a href="#directions">方向</a>
+      <a href="#gain">收获</a>
+      <a href="#quiz">测验</a>
+      <a href="#faq">FAQ</a>
+    </nav>
+  </div>
+</header>
+
+<main id="main">
+  <!-- ============ Hero ============ -->
+  <section id="hero">
+    <div class="hero-glow g1" aria-hidden="true"></div>
+    <div class="hero-glow g2" aria-hidden="true"></div>
+    <canvas id="heroCanvas" aria-hidden="true"></canvas>
+    <div class="wrap hero-inner">
+      <span class="hero-badge">// 自动化学院学生会 · 办公室部门 2026 招新</span>
+      <h1 class="hero-title">让学院，<br>因为有你而<span class="grad grad-underline">顺畅运转</span></h1>
+      <p class="hero-lead">我们不是坐在办公室的人，我们是让所有活动转起来的人。四大方向虚位以待，<b style="color:var(--ok);font-weight:600">零基础也可报名</b>。</p>
+      <div class="hero-cta">
+        <a class="btn btn-primary" href="#apply">立即报名</a>
+        <a class="btn btn-ghost" href="#directions">看看哪个方向适合你</a>
+      </div>
+      <div class="hero-stats" role="list">
+        <div class="stat" role="listitem"><b>4<em>个</em></b><span>发展方向</span></div>
+        <div class="stat" role="listitem"><b id="statMember">18<em>人</em></b><span>在部成员</span></div>
+        <div class="stat" role="listitem"><b id="statEvent">20<em>+场</em></b><span>年统筹活动</span></div>
+        <div class="stat" role="listitem"><b>0<em>基础</em></b><span>也可报名</span></div>
+      </div>
+    </div>
+    <div class="scroll-hint" aria-hidden="true"><span>向下滚动</span><span class="line"></span></div>
+  </section>
+
+  <!-- ============ 滚动电影区：三章叙事 ============ -->
+  <section id="journey" class="sec" aria-label="三章叙事">
+    <span class="sec-watermark" aria-hidden="true">01</span>
+    <div class="wrap">
+      <div class="sec-head reveal">
+        <span class="sec-num">01 / 三章叙事</span>
+        <h2 class="sec-title">从「信号」到「运行」</h2>
+        <p class="sec-sub">继续往下滚 —— 看一个办公室人是怎么炼成的。</p>
+      </div>
+      <div class="journey">
+        <div class="journey-canvas" aria-hidden="true"><canvas id="jcCanvas"></canvas></div>
+        <div class="journey-stage">
+          <div class="j-chapter jc-1 active">
+            <span class="j-num">CH.01 · 信号</span>
+            <h3>带着好奇进来</h3>
+            <p>你什么都不会，没关系。波形刚起步时，也只是一个小小的抖动。</p>
+          </div>
+          <div class="j-chapter jc-2">
+            <span class="j-num">CH.02 · 接线</span>
+            <h3>在任务里学会接线</h3>
+            <p>一次次例会、一份份通知、一场场活动，技能像电路一样一条条接通。</p>
+          </div>
+          <div class="j-chapter jc-3">
+            <span class="j-num">CH.03 · 运行</span>
+            <h3>成为运转的一部分</h3>
+            <p>当你能独当一面，学院的每一次顺畅，都有你的一份信号。</p>
+          </div>
+        </div>
+        <div class="j-progress" aria-hidden="true"><i id="jBar"></i></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============ 公告栏 ============ -->
+  <section id="notice" aria-label="招新公告">
+    <div class="wrap">
+      <div class="notice-card reveal">
+        <div class="notice-txt">
+          <b>2026 招新报名中</b>
+          <span>对象：自动化学院 2026 级新生 · 干事名额 6-8 名</span>
+        </div>
+        <div class="cd" id="countdown" role="timer" aria-label="报名截止倒计时">
+          <div class="cd-cell"><b id="cdD">--</b><span>天</span></div>
+          <div class="cd-cell"><b id="cdH">--</b><span>时</span></div>
+          <div class="cd-cell"><b id="cdM">--</b><span>分</span></div>
+          <div class="cd-cell"><b id="cdS">--</b><span>秒</span></div>
+        </div>
+      </div>
+      <p class="dir-note" style="margin-top:10px">报名截止时间如有调整，以招新群内通知为准。</p>
+    </div>
+  </section>
+
+  <!-- ============ 科普区 ============ -->
+  <section id="about" class="sec">
+    <span class="sec-watermark" aria-hidden="true">02</span>
+    <div class="wrap">
+      <div class="sec-head reveal">
+        <span class="sec-num">02 / 关于办公室</span>
+        <h2 class="sec-title">办公室，到底是干什么的？</h2>
+      </div>
+      <p class="about-intro reveal">你以为的办公室：<b>盖章、写材料、坐冷板凳。</b><br>实际的办公室：<b>学生会的「中枢神经」</b>——每一次活动运转，背后都有我们。</p>
+      <div class="func-grid">
+        <div class="func reveal3d"><div class="func-ico"><svg width="20" height="20" viewBox="0 0 20 20" fill="none"><path d="M2 10c3-6 6-6 9 0s6 6 9 0" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/><circle cx="18" cy="7" r="1.4" fill="currentColor"/></svg></div><h4>中枢调度</h4><p>例会纪要、考勤、值班表 —— 部门的「大脑」</p></div>
+        <div class="func reveal3d reveal-d1"><div class="func-ico"><svg width="20" height="20" viewBox="0 0 20 20" fill="none"><path d="M5 3h7l3 3v11H5V3z" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round"/><path d="M7 9h6M7 12h6M7 15h4" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"/></svg></div><h4>公文管家</h4><p>通知、策划案、公告 —— 全院信息的官方出口</p></div>
+        <div class="func reveal3d reveal-d2"><div class="func-ico"><svg width="20" height="20" viewBox="0 0 20 20" fill="none"><path d="M3 8h14v9H3V8zM5 8V5h10v3" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round"/><circle cx="10" cy="12" r="1.6" fill="currentColor"/></svg></div><h4>物资总管</h4><p>活动物资、设备、场地 —— 运动会的帐篷谁出？我们</p></div>
+        <div class="func reveal3d reveal-d3"><div class="func-ico"><svg width="20" height="20" viewBox="0 0 20 20" fill="none"><circle cx="10" cy="10" r="7" stroke="currentColor" stroke-width="1.8"/><path d="M10 6.5v7M7.5 8.5h5" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/></svg></div><h4>财务能手</h4><p>预算、报销流程 —— 先学会「把钱花明白」</p></div>
+      </div>
+      <p class="about-tail reveal">听起来很专业？<b>没关系，来了全教会。</b></p>
+    </div>
+  </section>
+
+  <!-- ============ 方向站 ============ -->
+  <section id="directions" class="sec">
+    <span class="sec-watermark" aria-hidden="true">03</span>
+    <div class="wrap">
+      <div class="sec-head reveal">
+        <span class="sec-num">03 / 四大方向</span>
+        <h2 class="sec-title">总有一个方向，写着你的名字</h2>
+        <p class="sec-sub">点击方向卡片，看看这个岗位的日常与要求。</p>
+      </div>
+      <div class="dir-draw reveal" aria-hidden="true">
+        <svg viewBox="0 0 480 46" preserveAspectRatio="none"><path id="dirWave" pathLength="1" d="M0 23 C60 5,120 5,180 23 S300 41,360 23 S440 8,480 20"/></svg>
+      </div>
+      <div class="dir-strip" id="dirStrip"></div>
+      <p class="dir-note">方向可多选，最终以面试双选为准</p>
+    </div>
+  </section>
+
+  <!-- ============ 办公室的一天 ============ -->
+  <section id="day" class="sec">
+    <span class="sec-watermark" aria-hidden="true">04</span>
+    <div class="wrap">
+      <div class="sec-head reveal">
+        <span class="sec-num">04 / 一日实录</span>
+        <h2 class="sec-title">加入后，你的一天长这样</h2>
+        <p class="sec-sub">一位办公室干事的日常切片。</p>
+      </div>
+      <div class="day-rail">
+        <div class="day-step reveal"><span class="day-dot" aria-hidden="true"></span><div class="day-card"><div class="day-time">09:00 例会</div><h4>记录会议纪要</h4><p>第一次发现，「开会」也能开得有条理。</p></div></div>
+        <div class="day-step reveal"><span class="day-dot" aria-hidden="true"></span><div class="day-card"><div class="day-time">12:30 值班</div><h4>下发全院通知</h4><p>学会把一件事说清楚，让每个人看懂。</p></div></div>
+        <div class="day-step reveal"><span class="day-dot" aria-hidden="true"></span><div class="day-card"><div class="day-time">15:00 统筹</div><h4>活动物资清点</h4><p>迎新晚会的幕后，从一张物资清单开始。</p></div></div>
+        <div class="day-step reveal"><span class="day-dot" aria-hidden="true"></span><div class="day-card"><div class="day-time">21:00 复盘</div><h4>和部长一起复盘</h4><p>今天又涨一个新技能，离「靠谱」更近一步。</p></div></div>
+      </div>
+      <p class="day-tail reveal">一天下来不轻松，但很充实 —— <b>这就是办公室的日常。</b></p>
+    </div>
+  </section>
+
+  <!-- ============ 收获 ============ -->
+  <section id="gain" class="sec">
+    <span class="sec-watermark" aria-hidden="true">05</span>
+    <div class="wrap">
+      <div class="sec-head reveal">
+        <span class="sec-num">05 / 你能收获什么</span>
+        <h2 class="sec-title">带走的不只是经历</h2>
+      </div>
+      <div class="gain-grid">
+        <div class="card gain reveal3d"><span class="gain-ico">01</span><span class="tag">hard_skills</span><h4>硬技能</h4><p>公文写作 / Office 进阶 / 策划案 / 报销流程 —— 简历上写得出的一技之长。</p></div>
+        <div class="card gain reveal3d reveal-d1"><span class="gain-ico">02</span><span class="tag">soft_power</span><h4>软实力</h4><p>统筹协调 / 沟通表达 / 时间管理 —— 「交给你的事，我放心」。</p></div>
+        <div class="card gain reveal3d reveal-d2"><span class="gain-ico">03</span><span class="tag">credits</span><h4>综测与评优</h4><p>院级活动组织可计综测加分，评优评先、入党推优材料有据可依（以学院文件为准）。</p></div>
+        <div class="card gain reveal3d reveal-d3"><span class="gain-ico">04</span><span class="tag">crew</span><h4>人际圈</h4><p>认识主席团与优秀学长学姐，收获一群并肩作战的战友。</p></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============ 成长路径 ============ -->
+  <section id="path" class="sec">
+    <span class="sec-watermark" aria-hidden="true">06</span>
+    <div class="wrap">
+      <div class="sec-head reveal">
+        <span class="sec-num">06 / 成长路径</span>
+        <h2 class="sec-title">从干事到主席团</h2>
+      </div>
+      <div class="path-strip">
+        <div class="path-card reveal3d"><span class="path-year">YEAR 1 · 干事</span><h4>跟项目 · 学技能</h4><p>有专属「师父」传帮带，从写好一份通知开始。</p></div>
+        <div class="path-card reveal3d reveal-d1"><span class="path-year">YEAR 2 · 组长/副部长</span><h4>带一个项目</h4><p>从执行者到组织者，独立负责一个方向。</p></div>
+        <div class="path-card reveal3d reveal-d2"><span class="path-year">YEAR 3 · 部长/主席团</span><h4>统筹部门 · 对接学院</h4><p>履历里最硬的一笔，学院里的名片。</p></div>
+      </div>
+      <p class="path-tail reveal">我们不承诺每个人都能走到最后，<b>但每一步都会有人带你走。</b></p>
+    </div>
+  </section>
+
+  <!-- ============ 人设测验 ============ -->
+  <section id="quiz" class="sec">
+    <span class="sec-watermark" aria-hidden="true">07</span>
+    <div class="wrap">
+      <div class="sec-head reveal">
+        <span class="sec-num">07 / 人设测验</span>
+        <h2 class="sec-title">测测你的「办公室人设」</h2>
+        <p class="sec-sub">3 道题，测出你适合往哪个方向发展。</p>
+      </div>
+      <div class="quiz-box reveal">
+        <div class="quiz-progress">
+          <span class="quiz-step" id="quizStep">1 / 3</span>
+          <div class="sig" id="quizSig" aria-hidden="true"><i></i><i></i><i></i></div>
+        </div>
+        <div id="quizStage"></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============ 部门生活 ============ -->
+  <section id="life" class="sec">
+    <span class="sec-watermark" aria-hidden="true">08</span>
+    <div class="wrap">
+      <div class="sec-head reveal">
+        <span class="sec-num">08 / 部门生活</span>
+        <h2 class="sec-title">并肩作战，有梗有爱</h2>
+      </div>
+      <div class="life-strip" aria-label="部门生活照片（占位）">
+        <div class="life-card lc-1 reveal"><span class="life-tag">例会现场</span><div class="ph"><svg viewBox="0 0 24 24" fill="none"><rect x="3" y="5" width="18" height="14" rx="2" stroke="currentColor" stroke-width="1.5"/><circle cx="9" cy="10" r="1.6" stroke="currentColor" stroke-width="1.4"/><path d="M5.5 17l4-4 3 3 2.5-2.5 3.5 3.5" stroke="currentColor" stroke-width="1.4" stroke-linecap="round"/></svg><span>照片整理中</span></div></div>
+        <div class="life-card lc-2 reveal reveal-d1"><span class="life-tag">团建日常</span><div class="ph"><svg viewBox="0 0 24 24" fill="none"><path d="M7 10h10M7 14h6" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"/><rect x="4" y="4" width="16" height="16" rx="4" stroke="currentColor" stroke-width="1.5"/></svg><span>照片整理中</span></div></div>
+        <div class="life-card lc-3 reveal reveal-d2"><span class="life-tag">活动现场</span><div class="ph"><svg viewBox="0 0 24 24" fill="none"><path d="M12 3v2M12 19v2M3 12h2M19 12h2M5.6 5.6l1.4 1.4M17 17l1.4 1.4M18.4 5.6L17 7M7 17l-1.4 1.4" stroke="currentColor" stroke-width="1.4" stroke-linecap="round"/><circle cx="12" cy="12" r="3.4" stroke="currentColor" stroke-width="1.5"/></svg><span>照片整理中</span></div></div>
+        <div class="life-card lc-4 reveal reveal-d3"><span class="life-tag">生日会</span><div class="ph"><svg viewBox="0 0 24 24" fill="none"><path d="M12 8a4 4 0 0 1 4-4c0 2.2-1.8 4-4 4zm0 0a4 4 0 0 0-4-4c0 2.2 1.8 4 4 4z" stroke="currentColor" stroke-width="1.5" stroke-linejoin="round"/><rect x="6" y="10" width="12" height="10" rx="2" stroke="currentColor" stroke-width="1.5"/><path d="M9 10v10M15 10v10" stroke="currentColor" stroke-width="1.3"/></svg><span>照片整理中</span></div></div>
+      </div>
+      <p class="life-swipe">左右滑动查看更多</p>
+      <div class="life-vibe">
+        <span class="vibe-chip">并肩作战</span>
+        <span class="vibe-chip">有梗有爱</span>
+        <span class="vibe-chip">一起成长</span>
+      </div>
+      <p class="life-quote">忙的时候一起熬夜改策划，<b>闲的时候一起干饭爬山。</b></p>
+    </div>
+  </section>
+
+  <!-- ============ 报名流程 ============ -->
+  <section id="join" class="sec">
+    <span class="sec-watermark" aria-hidden="true">09</span>
+    <div class="wrap">
+      <div class="sec-head reveal">
+        <span class="sec-num">09 / 报名流程</span>
+        <h2 class="sec-title">四步，让热爱上场</h2>
+      </div>
+      <div class="join-rail" id="joinRail">
+        <div class="join-link" aria-hidden="true"><i id="joinFill"></i></div>
+        <div class="join-step reveal"><span class="join-dot">1</span><div class="join-body"><h4>扫码进群</h4><p>找到组织，招新答疑都在这。</p></div></div>
+        <div class="join-step reveal reveal-d1"><span class="join-dot">2</span><div class="join-body"><h4>填报名表</h4><p>线上 1 分钟，写下你的第一行介绍。</p></div></div>
+        <div class="join-step reveal reveal-d2"><span class="join-dot">3</span><div class="join-body"><h4>轻松面试</h4><p>一次聊天，不考专业题。<span class="tip">面试不吓人</span></p></div></div>
+        <div class="join-step reveal reveal-d3"><span class="join-dot">4</span><div class="join-body"><h4>录取通知</h4><p>群内公布 + 通知到位，双向选择。</p></div></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============ FAQ ============ -->
+  <section id="faq" class="sec">
+    <span class="sec-watermark" aria-hidden="true">10</span>
+    <div class="wrap">
+      <div class="sec-head reveal">
+        <span class="sec-num">10 / 常见问题</span>
+        <h2 class="sec-title">你想问的，都在这里</h2>
+      </div>
+      <div id="faqList"></div>
+    </div>
+  </section>
+
+  <!-- ============ 报名区 ============ -->
+  <section id="apply" class="sec">
+    <span class="sec-watermark" aria-hidden="true">11</span>
+    <div class="wrap">
+      <div class="apply-draw" aria-hidden="true">
+        <svg viewBox="0 0 380 40" preserveAspectRatio="none"><path id="applyWave" pathLength="1" d="M0 20 C50 4,100 4,150 20 S250 36,300 20 S350 8,380 14"/></svg>
+      </div>
+      <h2 class="apply-title reveal">故事结束了，<br>现在<span class="grad grad-underline">轮到你入场</span></h2>
+      <p class="apply-sub reveal">你的故事，从第一份纪要开始。</p>
+      <div class="apply-qr reveal" id="qrBox">
+        <canvas id="qrCanvas" width="152" height="152" aria-label="招新群二维码占位"></canvas>
+      </div>
+      <div class="apply-actions reveal">
+        <a class="btn btn-primary btn-block" id="groupBtn" href="#" target="_blank" rel="noopener">扫码进招新群</a>
+        <a class="btn btn-ghost btn-block" id="formBtn" href="#" target="_blank" rel="noopener">填写报名表</a>
+      </div>
+      <p class="apply-note reveal">如有疑问，可在招新群内直接提问。<br><b>本页面由自动化学院学生会办公室制作</b> · 招新信息以群内通知为准</p>
+    </div>
+  </section>
+</main>
+
+<!-- ============ 页脚 ============ -->
+<footer>
+  <div class="foot-brand">
+    <svg viewBox="0 0 32 32" fill="none" aria-hidden="true"><path d="M3 20c4-10 8-10 12 0s8 10 12 0 3-6 3-6" stroke="#3B5BD6" stroke-width="2.6" stroke-linecap="round"/><circle cx="28" cy="12" r="2.2" fill="#F68B1E"/></svg>
+    自动化学院学生会 · 办公室部门
+  </div>
+  <div class="foot-line">以电路之名 · 汇热忱之心<br>自动化学院学生会办公室出品 · 最终解释权归学院学生会所有</div>
+</footer>
+
+<!-- ============ 方向详情弹窗 ============ -->
+<div class="modal" id="dirModal" aria-hidden="true">
+  <div class="dm-backdrop" data-close></div>
+  <div class="dm-card" role="dialog" aria-modal="true" aria-labelledby="dmTitle">
+    <button class="dm-close" data-close aria-label="关闭">✕</button>
+    <div id="dmBody"></div>
+  </div>
+</div>
+
+<!-- ============ 悬浮元素 ============ -->
+<div class="apply-bar" id="applyBar">
+  <div class="apply-bar-in">
+    <div class="apply-bar-txt"><b id="abText">报名进行中 · 名额有限</b><span id="abCd">距截止还有 -- 天</span></div>
+    <a class="btn btn-primary" href="#apply">立即报名</a>
+  </div>
+</div>
+<button class="back-top" id="backTop" aria-label="返回顶部">↑</button>
+
+<script>
+(function(){
+'use strict';
+/* ============================================================
+   配置区 —— 部署时只需修改这里
+   ============================================================ */
+var CONFIG = {
+  deadline: '2026-09-15T23:59:59+08:00', // TODO: 替换为实际报名截止时间
+  groupUrl: '#',   // TODO: 替换为招新群链接（或改成群二维码图片 assets/qr-group.png）
+  formUrl: '#',    // TODO: 替换为报名表链接
+  memberCount: 18, // TODO: 在部成员人数
+  eventCount: 20   // TODO: 年统筹活动场次
+};
+
+/* ============================================================
+   四大方向数据 —— 增删方向只改这里
+   ============================================================ */
+var DIRECTIONS = [
+  {
+    id:'doc', num:'01', name:'文书担当', tag:'// 公文 · 策划 · 文案', icon:'DOC',
+    quote:'把每一份通知，写成人人看得懂的话。',
+    desc:'全院信息的「官方出口」：通知、策划案、会议纪要、公文写作，都由文书担当经手。练就一手漂亮的 Office 与写作功底。',
+    works:['通知与公告的起草、排版、发布','活动策划案与会议纪要撰写','学生会文件归档与制度整理','对接学院老师，按规范出文'],
+    life:['深夜改稿','文字洁癖','奶茶补给'],
+    req:'细心耐心、文字感觉好；写作基础不强也没关系，有文书培训。',
+    count:'拟招 2-3 人',
+    growth:'从文书干事 → 宣传与策划组负责人'
+  },
+  {
+    id:'plan', num:'02', name:'统筹担当', tag:'// 会务 · 值班 · 日程', icon:'PLN',
+    quote:'让每一场会议、每一次值班，都严丝合缝。',
+    desc:'部门运转的「时钟」：例会组织、考勤值班表、跨部门协调，全院的节奏由你校准。最锻炼组织与时间管理能力。',
+    works:['例会与大型会务的组织筹备','值班表、考勤与任务排期','跨部门协调与进度跟进','活动流程的整体节奏把控'],
+    life:['日程表狂魔','开会搭子','效率至上'],
+    req:'条理清晰、靠谱守时；愿意主动承担，敢于组织大家。',
+    count:'拟招 2-3 人',
+    growth:'从统筹干事 → 会务与项目组负责人'
+  },
+  {
+    id:'fin', num:'03', name:'财务担当', tag:'// 预算 · 报销 · 物资', icon:'FIN',
+    quote:'把钱花明白，把物资管到位。',
+    desc:'活动的「粮草官」：预算编制、报销流程、物资场地统筹，先学会「怎么把钱花明白」，毕业前就有一手真本事。',
+    works:['活动预算编制与经费管理','票据整理与报销流程','物资采买、清点与场地申请','运动会/晚会物资调度'],
+    life:['算账小能手','精打细算','团建金主'],
+    req:'认真细致、有责任心；数学好不好无所谓，细心最重要。',
+    count:'拟招 1-2 人',
+    growth:'从财务干事 → 综合事务组负责人'
+  },
+  {
+    id:'lia', num:'04', name:'联络担当', tag:'// 对接 · 通知 · 氛围', icon:'LIA',
+    quote:'连接部门与全院，也连接彼此。',
+    desc:'各部门之间的「桥梁」：内外对接、通知触达、团建组织。社牛与慢热都能在这里找到自己的位置。',
+    works:['与主席团、各部门的日常对接','通知的精准触达与反馈收集','招新、团建等活动的组织策划','部门氛围与文化建设'],
+    life:['群聊顶流','气氛组','火锅局组织者'],
+    req:'乐于沟通、亲和力强；慢热也没关系，我们带你先从「打招呼」开始。',
+    count:'拟招 1-2 人',
+    growth:'从联络干事 → 外联与文化建设负责人'
+  }
+];
+
+/* ============================================================
+   测验数据
+   ============================================================ */
+var QUIZ = [
+  { q:'朋友眼中的你，更像哪一种？',
+    opts:[
+      {k:'A', t:'靠谱稳重的「老黄牛」，交给我放心', d:{plan:2, fin:1}},
+      {k:'B', t:'点子多脑洞大的「创意担当」', d:{doc:2, plan:1}},
+      {k:'C', t:'见人自来熟的「气氛组」', d:{lia:2, plan:1}}
+    ]},
+  { q:'拿到一份活动策划案，你会先看哪部分？',
+    opts:[
+      {k:'A', t:'预算和物资，先算账', d:{fin:2, plan:1}},
+      {k:'B', t:'流程和时间线，顺不顺', d:{plan:2, doc:1}},
+      {k:'C', t:'宣传和文案，够不够吸引人', d:{doc:2, lia:1}}
+    ]},
+  { q:'活动当天突发状况，你的第一反应是？',
+    opts:[
+      {k:'A', t:'稳住现场，先别乱', d:{plan:2, fin:1}},
+      {k:'B', t:'立刻想一个备选方案', d:{doc:2, plan:1}},
+      {k:'C', t:'摇人，一起想办法', d:{lia:2, fin:1}}
+    ]}
+];
+
+/* ============================================================
+   FAQ 数据
+   ============================================================ */
+var FAQS = [
+  ['完全没经验、不会 Office 可以吗？','可以。大一大部分人都不会，我们有「传帮带」培训，从写通知开始教，包教会。'],
+  ['办公室会不会很忙、很累？','忙而不卷：有活动任务时集中投入，平时值班按表轮换，部长会协调安排，不会压榨你的时间。'],
+  ['面试难不难？会不会被刷？','就是一次轻松聊天：聊聊你为什么想加入、怎么看团队，不考任何专业知识，双向选择。'],
+  ['综测加分和评优是真的吗？','按学院学生会考核文件执行，参与组织工作可计相关加分，具体以学院正式文件为准。'],
+  ['同时报了好几个部门，可以吗？','当然可以，我们尊重你的选择。建议优先考虑 1-2 个，把精力留给真正喜欢的事。'],
+  ['什么时候截止报名？','页面顶部有倒计时。如时间调整，以招新群内通知为准，错过时间也可以进群咨询补录。']
+];
+
+/* ============================================================
+   工具
+   ============================================================ */
+function $(s,el){return (el||document).querySelector(s)}
+function $$(s,el){return Array.prototype.slice.call((el||document).querySelectorAll(s))}
+var reduceMotion = window.matchMedia && window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+
+/* ============================================================
+   开场动画：波形飞入 + 文字显影
+   ============================================================ */
+(function(){
+  var intro=$('#intro'), cv=$('#introCanvas'), skip=$('#introSkip'), line=$('#introLine');
+  if(!intro) return;
+  var WORD='自动化学院学生会 · 办公室部门';
+  var chs=WORD.split('').map(function(c){var s=document.createElement('span');s.className='ch';s.textContent=c===' '?'\u00A0':c;return s});
+  chs.forEach(function(s){line.appendChild(s)});
+  var done=false, finished=false;
+
+  function finish(){
+    if(finished) return; finished=true;
+    intro.classList.add('done');
+    document.body.classList.add('intro-done');
+    setTimeout(function(){intro.style.display='none'},650);
+  }
+  function skipIntro(){
+    if(done) return; done=true;
+    document.body.classList.add('intro-done');
+    var t=performance.now();
+    // 立即显影全部文字
+    chs.forEach(function(s,i){setTimeout(function(){s.classList.add('on')},i*8)});
+    $('.intro-sub').classList.add('on');
+    setTimeout(finish,450);
+  }
+  skip.addEventListener('click',skipIntro);
+
+  if(reduceMotion){skipIntro();return}
+  var ctx=cv.getContext('2d');
+  if(!ctx){skipIntro();return}
+  function resize(){
+    var d=Math.min(window.devicePixelRatio||1,2);
+    cv.width=window.innerWidth*d; cv.height=window.innerHeight*d;
+    ctx.setTransform(d,0,0,d,0,0);
+  }
+  resize(); window.addEventListener('resize',resize);
+
+  var W,H,t0=performance.now(),DUR=2400,subOn=false;
+  function step(now){
+    if(done){return}
+    var t=Math.min((now-t0)/DUR,1);
+    var e=1-Math.pow(1-t,3);
+    W=window.innerWidth; H=window.innerHeight;
+    ctx.clearRect(0,0,W,H);
+    // 网格点阵
+    ctx.fillStyle='rgba(155,170,210,.06)';
+    for(var x=0;x<W;x+=26){for(var y=H*.35;y<H;y+=26){ctx.fillRect(x,y,1.2,1.2)}}
+    // 主波形从左飞入
+    var seg=Math.max(W*0.06,W*0.75*e);   // 波形已扫过的长度
+    var amp=Math.min(90,H*0.16);
+    var y0=H*0.46;
+    ctx.lineWidth=3;
+    ctx.shadowColor='rgba(91,124,240,.9)';ctx.shadowBlur=22;
+    ctx.strokeStyle='#5B7CF0';
+    ctx.beginPath();
+    for(var x=0;x<=seg;x+=3){
+      var y=y0+Math.sin(x*0.018-0.9)*amp*Math.sin(Math.min(x/seg,1)*Math.PI*0.5);
+      x===0?ctx.moveTo(x,y):ctx.lineTo(x,y);
+    }
+    ctx.stroke();
+    // 信号橙亮点（波形尖端）
+    if(e>0.05){
+      var tx=seg,ty=y0+Math.sin(tx*0.018-0.9)*amp;
+      ctx.shadowColor='rgba(246,139,30,.95)';ctx.shadowBlur=26;
+      ctx.fillStyle='#F68B1E';
+      ctx.beginPath();ctx.arc(tx,ty,5+e*2,0,Math.PI*2);ctx.fill();
+      // 尾迹粒子
+      ctx.shadowBlur=10;
+      for(var i=0;i<14;i++){
+        var px=tx-Math.random()*90, py=ty+(Math.random()-.5)*46;
+        ctx.globalAlpha=(1-e)*0.5+Math.random()*0.3;
+        ctx.fillStyle=Math.random()>.5?'#5B7CF0':'#F68B1E';
+        ctx.beginPath();ctx.arc(px,py,1+Math.random()*2,0,Math.PI*2);ctx.fill();
+      }
+      ctx.globalAlpha=1;
+    }
+    // 文字显影时机
+    if(t>0.32 && !subOn){
+      subOn=true;
+      chs.forEach(function(s,i){setTimeout(function(){s.classList.add('on')},i*34)});
+      setTimeout(function(){$('.intro-sub').classList.add('on')},chs.length*34+160);
+    }
+    if(t>=1){done=true;setTimeout(finish,420);return}
+    requestAnimationFrame(step);
+  }
+  requestAnimationFrame(step);
+  // 超时兜底：3.4s 强制结束（防 canvas 异常导致卡屏）
+  setTimeout(function(){if(!finished)skipIntro()},3400);
+})();
+
+/* ============================================================
+   顶栏滚动态 / 锚点高亮 / 返回顶部 / 底部报名栏
+   ============================================================ */
+(function(){
+  var topbar=$('#topbar'), backTop=$('#backTop'), applyBar=$('#applyBar');
+  var hero=$('#hero'), notice=$('#notice'), navLinks=$$('.nav-links a');
+  var lastY=0;
+  function onScroll(){
+    var y=window.scrollY||window.pageYOffset;
+    topbar.classList.toggle('scrolled',y>40);
+    var heroBottom=hero.offsetTop+hero.offsetHeight;
+    applyBar.classList.toggle('show',y>heroBottom);
+    backTop.classList.toggle('show',y>600);
+    // 锚点高亮
+    var cur='hero';
+    [['#directions','directions'],['#gain','gain'],['#quiz','quiz'],['#faq','faq']].forEach(function(pair){
+      var el=document.getElementById(pair[1]);
+      if(el && y>=el.offsetTop-140) cur=pair[0];
+    });
+    navLinks.forEach(function(a){a.classList.toggle('active',a.getAttribute('href')===cur)});
+    lastY=y;
+  }
+  window.addEventListener('scroll',onScroll,{passive:true});
+  onScroll();
+  backTop.addEventListener('click',function(){window.scrollTo({top:0,behavior:reduceMotion?'auto':'smooth'})});
+})();
+
+/* ============================================================
+   滚动渐入 + 波形描画
+   ============================================================ */
+(function(){
+  var io=new IntersectionObserver(function(entries){
+    entries.forEach(function(en){
+      if(en.isIntersecting){en.target.classList.add('in');io.unobserve(en.target)}
+    });
+  },{threshold:.15,rootMargin:'0px 0px -8% 0px'});
+  $$('.reveal,.reveal3d').forEach(function(el){io.observe(el)});
+  // 波形描画（进入视口后 path 点亮）
+  var drawIO=new IntersectionObserver(function(entries){
+    entries.forEach(function(en){
+      if(!en.isIntersecting)return;
+      var el=en.target;
+      if(el.id==='dirWave'||el.id==='applyWave'){el.classList.add('drawn')}
+      drawIO.unobserve(el);
+    });
+  },{threshold:.4});
+  var dw=$('#dirWave'), aw=$('#applyWave');
+  if(dw)drawIO.observe(dw);
+  if(aw)drawIO.observe(aw);
+})();
+
+/* ============================================================
+   倒计时（信号格）
+   ============================================================ */
+(function(){
+  var D=$('#cdD'),H=$('#cdH'),M=$('#cdM'),S=$('#cdS'),abCd=$('#abCd');
+  var deadline=new Date(CONFIG.deadline).getTime();
+  function pad(n){return n<10?'0'+n:''+n}
+  function render(){
+    var now=Date.now(), diff=deadline-now;
+    if(diff<=0){
+      D.textContent=H.textContent=M.textContent='00';S.textContent='00';
+      abCd.textContent='报名已截止，可进群咨询补录';
+      $('#abText').textContent='报名已截止';
+      $('#countdown').setAttribute('aria-label','报名已截止');
+      return;
+    }
+    var d=Math.floor(diff/864e5),h=Math.floor(diff%864e5/36e5),m=Math.floor(diff%36e5/6e4),s=Math.floor(diff%6e4/1e3);
+    D.textContent=pad(d);H.textContent=pad(h);M.textContent=pad(m);S.textContent=pad(s);
+    abCd.textContent='距截止还有 '+d+' 天 '+pad(h)+':'+pad(m);
+  }
+  render();
+  setInterval(render,1000);
+})();
+
+/* ============================================================
+   数字滚动（在部成员 / 活动场次）
+   ============================================================ */
+(function(){
+  var statMember=$('#statMember'),statEvent=$('#statEvent');
+  function countUp(el,target){
+    if(!el)return;
+    var txt=el.textContent.replace(/[^\u4e00-\u9fff+]/g,''); // 保留中文与 +
+    var unit=(txt.match(/\u4eba/)||[''])[0];
+    var suffix=el.textContent.match(/\+\u573a/) ? '+场' : (unit==='人'?'人':'');
+    if(reduceMotion){el.textContent=target+suffix;return}
+    var t0=performance.now(),D=1100;
+    function step(now){
+      var p=Math.min((now-t0)/D,1),e=1-Math.pow(1-p,3);
+      el.textContent=Math.round(target*e)+suffix;
+      if(p<1)requestAnimationFrame(step);
+    }
+    requestAnimationFrame(step);
+  }
+  var io=new IntersectionObserver(function(entries){
+    entries.forEach(function(en){
+      if(en.isIntersecting){
+        countUp(statMember,CONFIG.memberCount);
+        countUp(statEvent,CONFIG.eventCount);
+        io.disconnect();
+      }
+    });
+  },{threshold:.5});
+  var hero=document.getElementById('hero');
+  if(hero)io.observe(hero);
+})();
+
+/* ============================================================
+   方向站：数组渲染 + 详情弹窗
+   ============================================================ */
+(function(){
+  var strip=$('#dirStrip'), modal=$('#dirModal'), body=$('#dmBody');
+  function esc(s){return String(s).replace(/&/g,'&amp;').replace(/</g,'&lt;').replace(/>/g,'&gt;').replace(/"/g,'&quot;')}
+  strip.innerHTML=DIRECTIONS.map(function(d){
+    return '<button class="dir-card" data-id="'+d.id+'" aria-haspopup="dialog">'+
+      '<span class="dir-num">'+d.num+'</span>'+
+      '<span class="dir-name">'+esc(d.name)+'</span>'+
+      '<span class="dir-tag">'+esc(d.tag)+'</span>'+
+      '<span class="dir-quote">'+esc(d.quote)+'</span>'+
+      '<span class="dir-more">查看岗位详情</span>'+
+    '</button>';
+  }).join('');
+  function open(id){
+    var d=null;DIRECTIONS.forEach(function(x){if(x.id===id)d=x});
+    if(!d)return;
+    body.innerHTML=
+      '<span class="dm-num">'+d.num+' / 方向详情</span>'+
+      '<h3 class="dm-title" id="dmTitle">'+esc(d.name)+'</h3>'+
+      '<span class="dm-tag">'+esc(d.tag)+'</span>'+
+      '<p class="dm-quote">「'+esc(d.quote)+'」</p>'+
+      '<p class="dm-desc">'+esc(d.desc)+'</p>'+
+      '<div class="dm-h">工作内容</div>'+
+      '<ul class="dm-works">'+d.works.map(function(w){return '<li>'+esc(w)+'</li>'}).join('')+'</ul>'+
+      '<div class="dm-h">团建日常</div>'+
+      '<div class="dm-chips">'+d.life.map(function(l){return '<span class="dm-chip">'+esc(l)+'</span>'}).join('')+'</div>'+
+      '<p class="dm-req"><b>招新要求：</b>'+esc(d.req)+'</p>'+
+      '<p class="dm-count"><b>'+esc(d.count)+'</b></p>'+
+      '<div class="dm-cta"><a class="btn btn-primary btn-block" href="#apply" data-close>就选这个方向，去报名</a></div>';
+    modal.classList.add('open');
+    modal.setAttribute('aria-hidden','false');
+    document.body.style.overflow='hidden';
+    var f=modal.querySelector('.btn'); if(f)f.focus();
+  }
+  function close(){
+    modal.classList.remove('open');
+    modal.setAttribute('aria-hidden','true');
+    document.body.style.overflow='';
+  }
+  strip.addEventListener('click',function(e){
+    var card=e.target.closest?e.target.closest('.dir-card'):null;
+    if(card)open(card.getAttribute('data-id'));
+  });
+  modal.addEventListener('click',function(e){
+    var t=e.target;
+    if(t.classList.contains('dm-backdrop')||t.closest('.dm-close')||t.closest('[data-close]')){
+      if(t.classList.contains('dm-backdrop')&&t!==e.target)return;
+      close();
+    }
+  });
+  document.addEventListener('keydown',function(e){if(e.key==='Escape'&&modal.classList.contains('open'))close()});
+})();
+
+/* ============================================================
+   人设测验
+   ============================================================ */
+(function(){
+  var stage=$('#quizStage'),stepEl=$('#quizStep'),sig=$('#quizSig');
+  var qIdx=0, scores={doc:0,plan:0,fin:0,lia:0};
+  function pickResult(){
+    var best=Object.keys(scores).sort(function(a,b){return scores[b]-scores[a]})[0];
+    var d=null;DIRECTIONS.forEach(function(x){if(x.id===best)d=x});
+    return d;
+  }
+  function renderQ(){
+    var q=QUIZ[qIdx];
+    stepEl.textContent=(qIdx+1)+' / '+QUIZ.length;
+    $$('i',sig).forEach(function(i,k){i.classList.toggle('on',k<qIdx)});
+    stage.innerHTML=
+      '<p class="quiz-q">'+esc(q.q)+'</p>'+
+      '<div class="quiz-opts">'+q.opts.map(function(o,oi){
+        return '<button class="q-opt" data-i="'+oi+'"><span class="k">'+o.k+'</span>'+esc(o.t)+'</button>';
+      }).join('')+'</div>';
+  }
+  function renderResult(d){
+    $$('i',sig).forEach(function(i){i.classList.add('on')});
+    stepEl.textContent='3 / 3 · 完成';
+    stage.innerHTML=
+      '<div class="quiz-result show">'+
+        '<span class="res-badge">// 匹配成功 · 办公室人设</span>'+
+        '<div class="res-name"><span class="grad">'+esc(d.name)+'</span></div>'+
+        '<p class="res-desc">'+esc(d.desc)+'</p>'+
+        '<p class="res-path">成长线：'+esc(d.growth)+'</p>'+
+        '<div class="res-actions">'+
+          '<a class="btn btn-primary btn-block" href="#apply">带着这个人设，去报名</a>'+
+          '<button class="res-share" id="shareBtn">复制人设分享文案，@你的搭子</button>'+
+          '<button class="btn btn-ghost btn-block" id="retryBtn">重新测试</button>'+
+        '</div>'+
+      '</div>';
+    var share=$('#shareBtn');
+    if(share)share.addEventListener('click',function(){
+      var txt='我测出是「'+d.name+'」⚡ 自动化学院学生会办公室招新中，4 大方向等你来选。测测你的办公室人设 → '+location.href;
+      copyText(txt,share);
+    });
+    $('#retryBtn').addEventListener('click',function(){
+      qIdx=0;scores={doc:0,plan:0,fin:0,lia:0};renderQ();
+    });
+  }
+  function esc(s){return String(s).replace(/&/g,'&amp;').replace(/</g,'&lt;').replace(/>/g,'&gt;')}
+  function copyText(txt,btn){
+    var ok=false;
+    if(navigator.clipboard&&navigator.clipboard.writeText){
+      navigator.clipboard.writeText(txt).then(function(){ok=true;flash(btn)}).catch(function(){fallback()});
+    }else fallback();
+    function fallback(){
+      var ta=document.createElement('textarea');ta.value=txt;ta.style.position='fixed';ta.style.opacity='0';
+      document.body.appendChild(ta);ta.select();
+      try{document.execCommand('copy');flash(btn)}catch(e){btn.textContent='复制失败，请手动复制弹窗文字'}
+      document.body.removeChild(ta);
+    }
+    function flash(b){var old=b.textContent;b.textContent='已复制 ✓';setTimeout(function(){b.textContent=old},1800)}
+  }
+  stage.addEventListener('click',function(e){
+    var opt=e.target.closest?e.target.closest('.q-opt'):null;
+    if(!opt)return;
+    var q=QUIZ[qIdx],o=q.opts[+opt.getAttribute('data-i')];
+    Object.keys(o.d).forEach(function(k){scores[k]+=o.d[k]});
+    qIdx++;
+    if(qIdx<QUIZ.length)renderQ();else renderResult(pickResult());
+  });
+  renderQ();
+})();
+
+/* ============================================================
+   FAQ 手风琴
+   ============================================================ */
+(function(){
+  var list=$('#faqList');
+  list.innerHTML=FAQS.map(function(f,i){
+    return '<div class="faq-item" data-i="'+i+'">'+
+      '<button class="faq-q" aria-expanded="false" aria-controls="faqA'+i+'">'+
+        '<span>'+f[0]+'</span><span class="ic" aria-hidden="true">+</span>'+
+      '</button>'+
+      '<div class="faq-a" id="faqA'+i+'"><div class="faq-a-inner"><p>'+f[1]+'</p></div></div>'+
+    '</div>';
+  }).join('');
+  list.addEventListener('click',function(e){
+    var btn=e.target.closest?e.target.closest('.faq-q'):null;
+    if(!btn)return;
+    var item=btn.parentElement, open=item.classList.contains('open');
+    $$('.faq-item.open').forEach(function(it){it.classList.remove('open');$('.faq-q',it).setAttribute('aria-expanded','false')});
+    if(!open){item.classList.add('open');btn.setAttribute('aria-expanded','true')}
+  });
+})();
+
+/* ============================================================
+   伪二维码占位（替换为真实群二维码图片后删除此段）
+   ============================================================ */
+(function(){
+  var cv=$('#qrCanvas');if(!cv)return;
+  var ctx=cv.getContext('2d');
+  var N=12,cell=Math.floor(cv.width/N);
+  ctx.fillStyle='#fff';ctx.fillRect(0,0,cv.width,cv.height);
+  ctx.fillStyle='#0B1024';
+  function finder(x,y){
+    ctx.fillRect(x*cell,y*cell,cell*3,cell*3);
+    ctx.fillStyle='#fff';ctx.fillRect((x+1)*cell,(y+1)*cell,cell,cell);ctx.fillStyle='#0B1024';
+    ctx.fillRect((x+1.3)*cell,(y+1.3)*cell,cell*.4,cell*.4);
+  }
+  finder(0,0);finder(N-3,0);finder(0,N-3);
+  var seed=42;
+  function rand(){seed=(seed*9301+49297)%233280;return seed/233280}
+  for(var y=0;y<N;y++)for(var x=0;x<N;x++){
+    var inFinder=(x<4&&y<4)||(x>N-5&&y<4)||(x<4&&y>N-5);
+    if(!inFinder&&rand()>.55)ctx.fillRect(x*cell+2,y*cell+2,cell-4,cell-4);
+  }
+  var tip=document.createElement('span');tip.className='tip';tip.textContent='招新群';
+  cv.parentElement.appendChild(tip);
+})();
+
+/* ============================================================
+   升级：全局粒子背景（电路星尘，滚动视差）
+   ============================================================ */
+(function(){
+  var cv=$('#bgCanvas');if(!cv||reduceMotion)return;
+  var ctx=cv.getContext('2d');if(!ctx)return;
+  var W,H,parts=[],DPR=Math.min(window.devicePixelRatio||1,2),running=true,COUNT=0;
+  function resize(){
+    W=window.innerWidth;H=window.innerHeight;
+    cv.width=Math.floor(W*DPR);cv.height=Math.floor(H*DPR);
+    ctx.setTransform(DPR,0,0,DPR,0,0);
+  }
+  function mk(){
+    return {x:Math.random()*W,y:Math.random()*H,r:.5+Math.random()*1.5,
+      vx:(Math.random()-.5)*.16,vy:-.02-Math.random()*.1,
+      a:.12+Math.random()*.38,ph:Math.random()*Math.PI*2,
+      c:Math.random()>.78?'246,139,30':'155,170,210'};
+  }
+  resize();
+  function setCount(){
+    COUNT=W<600?34:64;
+    parts.length=0;
+    for(var i=0;i<COUNT;i++)parts.push(mk());
+  }
+  setCount();
+  var scrollY=0;
+  window.addEventListener('scroll',function(){scrollY=window.scrollY||window.pageYOffset},{passive:true});
+  function tick(now){
+    if(!running)return;
+    ctx.clearRect(0,0,W,H);
+    for(var i=0;i<parts.length;i++){
+      var p=parts[i];
+      p.x+=p.vx;p.y+=p.vy;
+      if(p.y<-10){p.y=H+10;p.x=Math.random()*W}
+      if(p.x<-10)p.x=W+10;else if(p.x>W+10)p.x=-10;
+      var drift=(p.y-scrollY*.025)%(H+20);
+      if(drift<-10)drift+=H+20;
+      var tw=Math.sin(now*.0012+p.ph)*.12;
+      ctx.globalAlpha=Math.max(.04,p.a+tw);
+      ctx.fillStyle='rgb('+p.c+')';
+      ctx.shadowBlur=5;ctx.shadowColor='rgba('+p.c+',.55)';
+      ctx.beginPath();ctx.arc(p.x,drift,p.r,0,Math.PI*2);ctx.fill();
+    }
+    ctx.globalAlpha=1;ctx.shadowBlur=0;
+    requestAnimationFrame(tick);
+  }
+  requestAnimationFrame(tick);
+  document.addEventListener('visibilitychange',function(){
+    running=!document.hidden;
+    if(running)requestAnimationFrame(tick);
+  });
+  window.addEventListener('resize',function(){resize();setCount()});
+})();
+
+/* ============================================================
+   升级：滚动驱动引擎（Hero 视差淡出 / 方向站横向平移）
+   ============================================================ */
+(function(){
+  if(reduceMotion)return;
+  var heroInner=$('.hero-inner'),hint=$('.scroll-hint'),strip=$('#dirStrip');
+  var items=[];
+  function add(el,cfg){items.push({el:el,cfg:cfg,top:0,h:0,set:false})}
+  function measure(){
+    items.forEach(function(it){
+      var r=it.el.getBoundingClientRect();
+      it.top=r.top+window.scrollY;it.h=r.height;it.set=true;
+    });
+  }
+  function clamp(v,a,b){return v<a?a:v>b?b:v}
+  function ease(p){return 1-Math.pow(1-p,3)}
+  function update(){
+    if(!items.length)return;
+    var vh=window.innerHeight,y=window.scrollY||window.pageYOffset;
+    for(var i=0;i<items.length;i++){
+      var it=items[i];if(!it.set)continue;
+      var cfg=it.cfg;
+      var raw=cfg.abs?(y/cfg.dist):((vh+(y-it.top))/(vh+it.h));
+      var p=clamp(raw,0,1);
+      var pr=(p-cfg.from)/(cfg.to-cfg.from);
+      if(pr<0)pr=0;else if(pr>1)pr=1;
+      var e=ease(pr);
+      var tx=cfg.x0+(cfg.x1-cfg.x0)*e;
+      var ty=cfg.y0+(cfg.y1-cfg.y0)*e;
+      var op=cfg.o0+(cfg.o1-cfg.o0)*e;
+      it.el.style.transform='translate('+tx.toFixed(1)+'px,'+ty.toFixed(1)+'px)';
+      it.el.style.opacity=op.toFixed(3);
+    }
+  }
+  function onResize(){
+    items.forEach(function(it){
+      if(it.cfg.abs)it.cfg.dist=window.innerHeight*it.cfg.distRatio;
+    });
+    measure();update();
+  }
+  window.addEventListener('scroll',update,{passive:true});
+  window.addEventListener('resize',onResize);
+  if(heroInner)add(heroInner,{abs:true,distRatio:.8,dist:window.innerHeight*.8,from:.05,to:.75,x0:0,x1:0,y0:0,y1:-90,o0:1,o1:0});
+  if(hint)add(hint,{abs:true,distRatio:.5,dist:window.innerHeight*.5,from:.1,to:.6,x0:0,x1:0,y0:0,y1:26,o0:1,o1:0});
+  if(strip && window.innerWidth<768)add(strip,{abs:false,from:.15,to:.85,x0:0,x1:-150,y0:0,y1:0,o0:1,o1:1});
+  onResize();
+})();
+
+/* ============================================================
+   升级2：Hero 3D 波形球体 + 动态波形（替代弯曲虚线）
+   ============================================================ */
+(function(){
+  var cv=$('#heroCanvas');if(!cv)return;
+  var ctx=cv.getContext('2d');if(!ctx)return;
+  var W,H,pts=[],DPR=Math.min(window.devicePixelRatio||1,2),running=true,F=300;
+  function genSphere(n){
+    var arr=[],g=(1+Math.sqrt(5))/2;
+    for(var i=0;i<n;i++){
+      var th=Math.acos(1-2*(i+.5)/n),ph=2*Math.PI*i/g;
+      arr.push({x:Math.sin(th)*Math.cos(ph),y:Math.sin(th)*Math.sin(ph),z:Math.cos(th)});
+    }
+    return arr;
+  }
+  function resize(){
+    W=window.innerWidth;H=window.innerHeight;
+    cv.width=Math.floor(W*DPR);cv.height=Math.floor(H*DPR);
+    ctx.setTransform(DPR,0,0,DPR,0,0);
+    pts=genSphere(W<600?200:320);
+  }
+  resize();
+  var scrollY=0;
+  window.addEventListener('scroll',function(){scrollY=window.scrollY||window.pageYOffset},{passive:true});
+  function drawBase(t){
+    ctx.clearRect(0,0,W,H);
+    // 网格点阵
+    ctx.fillStyle='rgba(155,170,210,.05)';
+    for(var gx=0;gx<W;gx+=26)for(var gy=0;gy<H;gy+=26)ctx.fillRect(gx,gy,1.1,1.1);
+    // 球体（右上角，滚动驱动旋转）
+    var cx=W*.74, cy=H*.36, R=Math.min(W,H)*.2*(W<600?.92:1);
+    var rotY=t*.45+scrollY*.0011, rotX=Math.sin(t*.28)*.12+scrollY*.0003;
+    var sX=Math.sin(rotX),cX=Math.cos(rotX),sY=Math.sin(rotY),cY=Math.cos(rotY);
+    for(var i=0;i<pts.length;i++){
+      var p=pts[i];
+      var x1=p.x*cY+p.z*sY,z1=-p.x*sY+p.z*cY;
+      var y1=p.y*cX-z1*sX,z2=p.y*sX+z1*cX;
+      if(z2<-0.05)continue;
+      var f=F/(F+z2*R);
+      var px=cx+x1*R*f, py=cy+y1*R*f;
+      var dep=(z2+1)/2;
+      var al=.14+dep*.55;
+      ctx.fillStyle=dep>.7?'rgba(246,139,30,'+((dep-.7)*1.8).toFixed(2)+')':'rgba(155,170,210,'+al.toFixed(2)+')';
+      ctx.shadowBlur=dep>.7?12:4;
+      ctx.shadowColor=dep>.7?'rgba(246,139,30,.6)':'rgba(91,124,240,.4)';
+      ctx.beginPath();ctx.arc(px,py,dep*1.4+.35,0,Math.PI*2);ctx.fill();
+    }
+    ctx.shadowBlur=0;
+    // 环绕轨道
+    ctx.strokeStyle='rgba(91,124,240,.25)';ctx.lineWidth=1;
+    ctx.beginPath();ctx.ellipse(cx,cy,R*1.32,R*.4,rotY*.35,0,Math.PI*2);ctx.stroke();
+    // 动态波形（底部，替代弯曲虚线）
+    drawWave(t);
+  }
+  function drawWave(t){
+    var y0=H*.9,amp=Math.min(20,H*.028);
+    ctx.lineWidth=2;ctx.shadowBlur=14;
+    ctx.strokeStyle='rgba(91,124,240,.55)';ctx.shadowColor='rgba(91,124,240,.55)';
+    ctx.beginPath();
+    for(var x=0;x<=W;x+=4){
+      var y=y0+Math.sin(x*.013-t*2.1)*amp+Math.sin(x*.032+t*1.2)*amp*.4;
+      x===0?ctx.moveTo(x,y):ctx.lineTo(x,y);
+    }
+    ctx.stroke();
+    ctx.strokeStyle='rgba(246,139,30,.38)';ctx.shadowColor='rgba(246,139,30,.4)';
+    ctx.beginPath();
+    for(var x=0;x<=W;x+=4){
+      var y=y0+16+Math.sin(x*.008+t*1.5+2.1)*amp*.8;
+      x===0?ctx.moveTo(x,y):ctx.lineTo(x,y);
+    }
+    ctx.stroke();
+    for(var i=0;i<5;i++){
+      var xx=(t*(55+i*34))%W;
+      var yy=y0+Math.sin(xx*.013-t*2.1)*amp;
+      ctx.fillStyle='rgba(246,139,30,.85)';ctx.shadowBlur=15;
+      ctx.beginPath();ctx.arc(xx,yy,2.3,0,Math.PI*2);ctx.fill();
+    }
+    ctx.shadowBlur=0;
+  }
+  if(reduceMotion){
+    drawBase(0);
+    return;
+  }
+  var t0=performance.now();
+  function tick(){
+    if(!running)return;
+    drawBase((performance.now()-t0)*.001);
+    requestAnimationFrame(tick);
+  }
+  requestAnimationFrame(tick);
+  document.addEventListener('visibilitychange',function(){running=!document.hidden;if(running)requestAnimationFrame(tick)});
+  window.addEventListener('resize',resize);
+})();
+
+/* ============================================================
+   升级2：滚动电影区（三章叙事，滚动驱动）
+   ============================================================ */
+(function(){
+  var sec=$('#journey');if(!sec)return;
+  var chs=$$('.j-chapter',sec),bar=$('#jBar'),cv=$('#jcCanvas');
+  var ctx=cv?cv.getContext('2d'):null;
+  var W=0,H=0,DPR=Math.min(window.devicePixelRatio||1,2),progress=0,running=true;
+  function clamp(v,a,b){return v<a?a:v>b?b:v}
+  function resize(){
+    if(!cv||!ctx)return;
+    var r=cv.parentElement.getBoundingClientRect();
+    W=r.width;H=r.height;
+    cv.width=Math.floor(W*DPR);cv.height=Math.floor(H*DPR);
+    ctx.setTransform(DPR,0,0,DPR,0,0);
+  }
+  resize();
+  function setChapter(i){
+    chs.forEach(function(ch,k){ch.classList.toggle('active',k===i)});
+  }
+  function update(){
+    var r=sec.getBoundingClientRect(),vh=window.innerHeight;
+    var p=clamp((vh-r.top)/(vh+r.height),0,1);
+    progress=p;
+    setChapter(Math.min(2,Math.floor(p*3)));
+    if(bar)bar.style.width=(p*100).toFixed(1)+'%';
+  }
+  function draw(now){
+    if(!running)return;
+    if(ctx){
+      var t=now*.001,p=progress;
+      ctx.clearRect(0,0,W,H);
+      var y0=H*.52,amp=9+p*24;
+      // 网格底
+      ctx.fillStyle='rgba(155,170,210,.05)';
+      for(var gx=0;gx<W;gx+=24)for(var gy=0;gy<H;gy+=24)ctx.fillRect(gx,gy,1,1);
+      // 波1：初始信号
+      ctx.lineWidth=2.2;ctx.shadowBlur=16;ctx.shadowColor='rgba(91,124,240,.55)';
+      ctx.strokeStyle='rgba(91,124,240,.65)';
+      ctx.beginPath();
+      for(var x=0;x<=W;x+=3){
+        var y=y0+Math.sin(x*.014+t*1.7)*amp;
+        x===0?ctx.moveTo(x,y):ctx.lineTo(x,y);
+      }
+      ctx.stroke();
+      // 波2：接线（p>.22）
+      if(p>.22){
+        var p2=(p-.22)/.78;
+        ctx.strokeStyle='rgba(246,139,30,.6)';ctx.shadowColor='rgba(246,139,30,.45)';
+        ctx.beginPath();
+        for(var x=0;x<=W;x+=3){
+          var y=y0+13+Math.sin(x*.022-t*2.3+1.3)*amp*.72*p2;
+          x===0?ctx.moveTo(x,y):ctx.lineTo(x,y);
+        }
+        ctx.stroke();
+      }
+      // 波3：运行（p>.52，绿）
+      if(p>.52){
+        var p3=(p-.52)/.48;
+        ctx.strokeStyle='rgba(53,196,141,.6)';ctx.shadowColor='rgba(53,196,141,.45)';
+        ctx.beginPath();
+        for(var x=0;x<=W;x+=3){
+          var y=y0-13+Math.sin(x*.01+t*1.1+4)*amp*.62*p3;
+          x===0?ctx.moveTo(x,y):ctx.lineTo(x,y);
+        }
+        ctx.stroke();
+      }
+      // 光点沿波移动（数量随进度增长）
+      var n=1+Math.floor(p*4);
+      for(var i=0;i<n;i++){
+        var xx=(t*(52+i*27))%W;
+        var yy=y0+Math.sin(xx*.014+t*1.7)*amp;
+        ctx.fillStyle=i%2?'rgba(246,139,30,.95)':'rgba(53,196,141,.95)';
+        ctx.shadowBlur=16;
+        ctx.beginPath();ctx.arc(xx,yy,2.5,0,Math.PI*2);ctx.fill();
+      }
+      ctx.shadowBlur=0;
+    }
+    requestAnimationFrame(draw);
+  }
+  if(reduceMotion){
+    setChapter(0);
+    if(bar)bar.style.width='100%';
+    return;
+  }
+  window.addEventListener('scroll',update,{passive:true});
+  window.addEventListener('resize',function(){resize();update()});
+  update();
+  requestAnimationFrame(draw);
+  document.addEventListener('visibilitychange',function(){running=!document.hidden;if(running)requestAnimationFrame(draw)});
+})();
+
+/* ============================================================
+   入口
+   ============================================================ */
+(function(){
+  var groupBtn=$('#groupBtn'),formBtn=$('#formBtn');
+  function bindPlaceholder(btn,url){
+    if(url!=='#'){
+      btn.setAttribute('href',url);
+      return;
+    }
+    btn.addEventListener('click',function(e){
+      e.preventDefault();
+      var old=btn.textContent;
+      btn.textContent='链接待招新群发布后更新';
+      setTimeout(function(){btn.textContent=old},1800);
+    });
+  }
+  bindPlaceholder(groupBtn,CONFIG.groupUrl);
+  bindPlaceholder(formBtn,CONFIG.formUrl);
+})();
+})();
+</script>
+</body>
+</html>
